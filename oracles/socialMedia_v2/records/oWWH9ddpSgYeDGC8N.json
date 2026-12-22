@@ -1,0 +1,110 @@
+{
+  "submission_id": "oWWH9ddpSgYeDGC8N",
+  "model": "socialMedia_v2",
+  "invariant": "inv4",
+  "classification": "correct",
+  "prior_label": "dataset_correct",
+  "prior_label_matches": true,
+  "source": {
+    "source_file": "x3JXgWhJ3uti5Dzxz.json",
+    "source_line": 8030,
+    "model": "socialMedia_v2",
+    "decision": "keep",
+    "reason": "dataset_correct",
+    "invariant": "inv4",
+    "oracle_predicate": "inv4o",
+    "original_check": "check inv4 {\n\tverifypre[inv1o and inv2o and inv3o and no suggested,inv4,inv4o]\n} for 3",
+    "classification_basis": "recorded_original_check"
+  },
+  "context": "(some ThisShouldBeRejected iff ((inv4) and not (inv4o))) and (inv1o and inv2o and inv3o and no suggested)",
+  "scope_suffix": "for 3",
+  "original_body": "verifypre[inv1o and inv2o and inv3o and no suggested,inv4,inv4o]",
+  "original_command": "inv4",
+  "oracle": "inv4o",
+  "generated_model": "models/oWWH9ddpSgYeDGC8N.als",
+  "generated_sha256": "fc6544d4e743fb4a2aafba74bb2da3d5cc813b366eb8330d4818fef856e8d5c6",
+  "classified_model": "inv4/correct/oWWH9ddpSgYeDGC8N.als",
+  "solver_cache_key": "337e69f42233a40123afc63e25423192270e96b1ef6f8ddebe645b1437d2ef0d",
+  "solver_result": {
+    "status": "ok",
+    "solver": "sat4j",
+    "commands": {
+      "ODD_original": {
+        "sat": false,
+        "check": true,
+        "overall": 3,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 3,
+        "milliseconds": 1,
+        "xml": null
+      },
+      "ODD_feasible": {
+        "sat": true,
+        "check": false,
+        "overall": 3,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 3,
+        "milliseconds": 1,
+        "xml": "/home/goat/Code/PhD/Winter-Break-2026/Alloy4Fun Dataset/jaid_working_dataset/classified/socialMedia_v2/solver_cache/337e69f42233a40123afc63e25423192270e96b1ef6f8ddebe645b1437d2ef0d/ODD_feasible.xml",
+        "student_value": true,
+        "oracle_value": true,
+        "context_value": true
+      },
+      "ODD_under": {
+        "sat": false,
+        "check": false,
+        "overall": 3,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 3,
+        "milliseconds": 1,
+        "xml": null
+      },
+      "ODD_over": {
+        "sat": false,
+        "check": false,
+        "overall": 3,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 3,
+        "milliseconds": 1,
+        "xml": null
+      },
+      "ODD_correct": {
+        "sat": false,
+        "check": true,
+        "overall": 3,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 3,
+        "milliseconds": 1,
+        "xml": null
+      }
+    },
+    "warnings": [
+      "Line 49 column 18 in /home/goat/Code/PhD/Winter-Break-2026/Alloy4Fun Dataset/jaid_working_dataset/classified/socialMedia_v2/models/oWWH9ddpSgYeDGC8N.als:\nThis variable is unused."
+    ]
+  }
+}

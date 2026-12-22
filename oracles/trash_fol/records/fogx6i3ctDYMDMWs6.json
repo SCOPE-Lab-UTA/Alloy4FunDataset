@@ -1,0 +1,110 @@
+{
+  "submission_id": "fogx6i3ctDYMDMWs6",
+  "model": "trash_fol",
+  "invariant": "inv1",
+  "classification": "correct",
+  "prior_label": "dataset_correct",
+  "prior_label_matches": true,
+  "source": {
+    "source_file": "sDLK7uBCbgZon3znd.json",
+    "source_line": 16,
+    "model": "trash_fol",
+    "decision": "keep",
+    "reason": "dataset_correct",
+    "invariant": "inv1",
+    "oracle_predicate": "inv1o",
+    "original_check": "check inv1Ok {inv1 iff inv1o} for 4",
+    "classification_basis": "recorded_original_check"
+  },
+  "context": "no none",
+  "scope_suffix": "for 4",
+  "original_body": "inv1 iff inv1o",
+  "original_command": "inv1Ok",
+  "oracle": "inv1o",
+  "generated_model": "models/fogx6i3ctDYMDMWs6.als",
+  "generated_sha256": "f0054c0f4f9c0c81f988d9adab95d86c82e3086efd7e6f2f81dba5b53424ff78",
+  "classified_model": "inv1/correct/fogx6i3ctDYMDMWs6.als",
+  "solver_cache_key": "ba0a13bb04bd170436e127aaf4589e3ca89312d562bc3b7e566ebfa45acb9c92",
+  "solver_result": {
+    "status": "ok",
+    "solver": "sat4j",
+    "commands": {
+      "ODD_original": {
+        "sat": false,
+        "check": true,
+        "overall": 4,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 4,
+        "milliseconds": 5,
+        "xml": null
+      },
+      "ODD_feasible": {
+        "sat": true,
+        "check": false,
+        "overall": 4,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 4,
+        "milliseconds": 10,
+        "xml": "/home/goat/Code/PhD/Winter-Break-2026/Alloy4Fun Dataset/jaid_working_dataset/classified/trash_fol/solver_cache/ba0a13bb04bd170436e127aaf4589e3ca89312d562bc3b7e566ebfa45acb9c92/ODD_feasible.xml",
+        "student_value": false,
+        "oracle_value": false,
+        "context_value": true
+      },
+      "ODD_under": {
+        "sat": false,
+        "check": false,
+        "overall": 4,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 4,
+        "milliseconds": 8,
+        "xml": null
+      },
+      "ODD_over": {
+        "sat": false,
+        "check": false,
+        "overall": 4,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 4,
+        "milliseconds": 4,
+        "xml": null
+      },
+      "ODD_correct": {
+        "sat": false,
+        "check": true,
+        "overall": 4,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 4,
+        "milliseconds": 5,
+        "xml": null
+      }
+    },
+    "warnings": [
+      "Line 35 column 8 in /home/goat/Code/PhD/Winter-Break-2026/Alloy4Fun Dataset/jaid_working_dataset/classified/trash_fol/models/fogx6i3ctDYMDMWs6.als:\nSubset operator is redundant, because the right subexpression is always empty.\nLeft type = {this/File}\nRight type = {none}"
+    ]
+  }
+}

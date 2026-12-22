@@ -1,0 +1,112 @@
+{
+  "submission_id": "YckW9p8XFHkhCuuBN",
+  "model": "productionLine_v2",
+  "invariant": "inv4",
+  "classification": "correct",
+  "prior_label": "dataset_correct",
+  "prior_label_matches": true,
+  "source": {
+    "source_file": "bNCCf9FMRZoxqobfX.json",
+    "source_line": 4343,
+    "model": "productionLine_v2",
+    "decision": "keep",
+    "reason": "dataset_correct",
+    "invariant": "inv4",
+    "oracle_predicate": "inv4o",
+    "original_check": "check inv4 {\n\tinv1o and inv2o and inv3o implies\n\t(inv4 iff inv4o)\n} for 2",
+    "classification_basis": "recorded_original_check"
+  },
+  "context": "inv1o and inv2o and inv3o",
+  "scope_suffix": "for 2",
+  "original_body": "inv1o and inv2o and inv3o implies\n\t(inv4 iff inv4o)",
+  "original_command": "inv4",
+  "oracle": "inv4o",
+  "generated_model": "models/YckW9p8XFHkhCuuBN.als",
+  "generated_sha256": "30bf73be18d85721fcf31b0550fc4b56ce892be14df06860242de8a45cb6fc30",
+  "classified_model": "inv4/correct/YckW9p8XFHkhCuuBN.als",
+  "solver_cache_key": "159a2365b78c8509f28c6c60146b4966bdb9a7429fe9a2ca35e01a85d7c884b8",
+  "solver_result": {
+    "status": "ok",
+    "solver": "sat4j",
+    "commands": {
+      "ODD_original": {
+        "sat": false,
+        "check": true,
+        "overall": 2,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 2,
+        "milliseconds": 3,
+        "xml": null
+      },
+      "ODD_feasible": {
+        "sat": true,
+        "check": false,
+        "overall": 2,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 2,
+        "milliseconds": 3,
+        "xml": "/home/goat/Code/PhD/Winter-Break-2026/Alloy4Fun Dataset/jaid_working_dataset/classified/productionLine_v2/solver_cache/159a2365b78c8509f28c6c60146b4966bdb9a7429fe9a2ca35e01a85d7c884b8/ODD_feasible.xml",
+        "student_value": false,
+        "oracle_value": false,
+        "context_value": true
+      },
+      "ODD_under": {
+        "sat": false,
+        "check": false,
+        "overall": 2,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 2,
+        "milliseconds": 2,
+        "xml": null
+      },
+      "ODD_over": {
+        "sat": false,
+        "check": false,
+        "overall": 2,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 2,
+        "milliseconds": 3,
+        "xml": null
+      },
+      "ODD_correct": {
+        "sat": false,
+        "check": true,
+        "overall": 2,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 2,
+        "milliseconds": 2,
+        "xml": null
+      }
+    },
+    "warnings": [
+      "Line 59 column 38 in /home/goat/Code/PhD/Winter-Break-2026/Alloy4Fun Dataset/jaid_working_dataset/classified/productionLine_v2/models/WPoTn8iBzY8BouhpC.als:\nThe join operation here always yields an empty set.\nLeft type = {this/Human, this/Robot}\nRight type = {this/Workstation->this/Worker}",
+      "Line 59 column 51 in /home/goat/Code/PhD/Winter-Break-2026/Alloy4Fun Dataset/jaid_working_dataset/classified/productionLine_v2/models/WPoTn8iBzY8BouhpC.als:\nThe join operation here always yields an empty set.\nLeft type = {this/Human, this/Robot}\nRight type = {this/Workstation->this/Worker}",
+      "Line 59 column 47 in /home/goat/Code/PhD/Winter-Break-2026/Alloy4Fun Dataset/jaid_working_dataset/classified/productionLine_v2/models/WPoTn8iBzY8BouhpC.als:\n& is irrelevant because the two subexpressions are always disjoint.\nLeft type = {none}\nRight type = {none}"
+    ]
+  }
+}

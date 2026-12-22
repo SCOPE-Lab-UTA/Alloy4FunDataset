@@ -1,0 +1,71 @@
+{
+  "submission_id": "tG4Ky47d5GTYPJjJv",
+  "model": "productionLine_v1",
+  "invariant": "Inv1",
+  "classification": "correct",
+  "prior_label": "dataset_correct",
+  "prior_label_matches": true,
+  "source": {
+    "source_file": "jyS8Bmceejj9pLbTW.json",
+    "source_line": 2449,
+    "model": "productionLine_v1",
+    "decision": "keep",
+    "reason": "dataset_correct",
+    "invariant": "Inv1",
+    "oracle_predicate": "Inv1o",
+    "original_check": "check Inv1OK {\n    (Inv2o and Inv3o and Inv4o and (some ShouldBeRejected iff (Inv1 and not Inv1o))) implies (Inv1 iff Inv1o)\n}",
+    "classification_basis": "recorded_original_check"
+  },
+  "scope": 3,
+  "context": "(Inv2o and Inv3o and Inv4o and (some ShouldBeRejected iff (Inv1 and not Inv1o)))",
+  "generated_model": "models/tG4Ky47d5GTYPJjJv.als",
+  "generated_sha256": "7b4e127b157ae747c39ac14f5d0e872801e4111d5f459686f7ac0d798b548e73",
+  "solver_cache_key": "7f75a870d9c17123172ffe47932e4a04c9fa464630ada1b8151640e4b272833a",
+  "solver_result": {
+    "status": "ok",
+    "solver": "sat4j",
+    "commands": {
+      "ODD_feasible": {
+        "sat": true,
+        "check": false,
+        "overall": 3,
+        "bitwidth": 4,
+        "maxseq": 3,
+        "milliseconds": 7,
+        "xml": "/home/goat/Code/PhD/Winter-Break-2026/Alloy4Fun Dataset/jaid_working_dataset/classified/productionLine_v1/solver_cache/7f75a870d9c17123172ffe47932e4a04c9fa464630ada1b8151640e4b272833a/ODD_feasible.xml",
+        "student_value": false,
+        "oracle_value": false,
+        "context_value": true
+      },
+      "ODD_under": {
+        "sat": false,
+        "check": false,
+        "overall": 3,
+        "bitwidth": 4,
+        "maxseq": 3,
+        "milliseconds": 6,
+        "xml": null
+      },
+      "ODD_over": {
+        "sat": false,
+        "check": false,
+        "overall": 3,
+        "bitwidth": 4,
+        "maxseq": 3,
+        "milliseconds": 5,
+        "xml": null
+      },
+      "ODD_correct": {
+        "sat": false,
+        "check": true,
+        "overall": 3,
+        "bitwidth": 4,
+        "maxseq": 3,
+        "milliseconds": 5,
+        "xml": null
+      }
+    },
+    "warnings": []
+  },
+  "classified_model": "Inv1/correct/tG4Ky47d5GTYPJjJv.als"
+}

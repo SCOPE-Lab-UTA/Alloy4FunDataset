@@ -1,0 +1,110 @@
+{
+  "submission_id": "peC6eMFug5RfSymQX",
+  "model": "socialMedia_v2",
+  "invariant": "inv5",
+  "classification": "correct",
+  "prior_label": "dataset_correct",
+  "prior_label_matches": true,
+  "source": {
+    "source_file": "x3JXgWhJ3uti5Dzxz.json",
+    "source_line": 3210,
+    "model": "socialMedia_v2",
+    "decision": "keep",
+    "reason": "dataset_correct",
+    "invariant": "inv5",
+    "oracle_predicate": "inv5o",
+    "original_check": "check inv5 {\n\tverifypre[inv1o and inv2o and inv3o and inv4o and no suggested,inv5,inv5o]\n} for 3",
+    "classification_basis": "recorded_original_check"
+  },
+  "context": "(some ThisShouldBeRejected iff ((inv5) and not (inv5o))) and (inv1o and inv2o and inv3o and inv4o and no suggested)",
+  "scope_suffix": "for 3",
+  "original_body": "verifypre[inv1o and inv2o and inv3o and inv4o and no suggested,inv5,inv5o]",
+  "original_command": "inv5",
+  "oracle": "inv5o",
+  "generated_model": "models/peC6eMFug5RfSymQX.als",
+  "generated_sha256": "5d0cdc6580bc53c7a4abcb9302d03931a5f883a4587aa1907b0321e06ce7e89f",
+  "classified_model": "inv5/correct/peC6eMFug5RfSymQX.als",
+  "solver_cache_key": "5498156223aed258aee0c1fe31ad2b5c3d044545606df54c7a8144afd9c37f6b",
+  "solver_result": {
+    "status": "ok",
+    "solver": "sat4j",
+    "commands": {
+      "ODD_original": {
+        "sat": false,
+        "check": true,
+        "overall": 3,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 3,
+        "milliseconds": 1,
+        "xml": null
+      },
+      "ODD_feasible": {
+        "sat": true,
+        "check": false,
+        "overall": 3,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 3,
+        "milliseconds": 1,
+        "xml": "/home/goat/Code/PhD/Winter-Break-2026/Alloy4Fun Dataset/jaid_working_dataset/classified/socialMedia_v2/solver_cache/5498156223aed258aee0c1fe31ad2b5c3d044545606df54c7a8144afd9c37f6b/ODD_feasible.xml",
+        "student_value": true,
+        "oracle_value": true,
+        "context_value": true
+      },
+      "ODD_under": {
+        "sat": false,
+        "check": false,
+        "overall": 3,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 3,
+        "milliseconds": 1,
+        "xml": null
+      },
+      "ODD_over": {
+        "sat": false,
+        "check": false,
+        "overall": 3,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 3,
+        "milliseconds": 1,
+        "xml": null
+      },
+      "ODD_correct": {
+        "sat": false,
+        "check": true,
+        "overall": 3,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 3,
+        "milliseconds": 1,
+        "xml": null
+      }
+    },
+    "warnings": [
+      "Line 58 column 42 in /home/goat/Code/PhD/Winter-Break-2026/Alloy4Fun Dataset/jaid_working_dataset/classified/socialMedia_v2/models/peC6eMFug5RfSymQX.als:\n== is redundant, because the left and right expressions are always disjoint.\nLeft type = {this/Photo}\nRight type = {this/Day}"
+    ]
+  }
+}

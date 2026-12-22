@@ -1,0 +1,110 @@
+{
+  "submission_id": "Jz67P8Gc3oQENANrK",
+  "model": "trainStation_v1",
+  "invariant": "prop1",
+  "classification": "correct",
+  "prior_label": "dataset_correct",
+  "prior_label_matches": true,
+  "source": {
+    "source_file": "FwCGymHmbqcziisH5.json",
+    "source_line": 3,
+    "model": "trainStation_v1",
+    "decision": "keep",
+    "reason": "dataset_correct",
+    "invariant": "prop1",
+    "oracle_predicate": "prop1oracle",
+    "original_check": "check prop1ok {\n\t(some AcceptedInvalidInstance iff (prop1 and not prop1oracle)) implies (prop1 iff prop1oracle)\n} for 5 but 2 Train, 2 Signal",
+    "classification_basis": "recorded_original_check"
+  },
+  "context": "(some AcceptedInvalidInstance iff (prop1 and not prop1oracle))",
+  "scope_suffix": "for 5 but 2 Train, 2 Signal",
+  "original_body": "(some AcceptedInvalidInstance iff (prop1 and not prop1oracle)) implies (prop1 iff prop1oracle)",
+  "original_command": "prop1ok",
+  "oracle": "prop1oracle",
+  "generated_model": "models/Jz67P8Gc3oQENANrK.als",
+  "generated_sha256": "4aa5bb8a96b75e098e5e22a8ba496a29d9554da1e63e4ddd74bdbc4cfc499ed4",
+  "classified_model": "prop1/correct/Jz67P8Gc3oQENANrK.als",
+  "solver_cache_key": "b43da657ab4eab69c652178ef4d43bde11a687f3619f6dabad5f68e4957ba9c6",
+  "solver_result": {
+    "status": "ok",
+    "solver": "sat4j",
+    "commands": {
+      "ODD_original": {
+        "sat": false,
+        "check": true,
+        "overall": 5,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": 1,
+        "effective_maxtrace": 10,
+        "is_temporal": true,
+        "bitwidth": 4,
+        "maxseq": 5,
+        "milliseconds": 274,
+        "xml": null
+      },
+      "ODD_feasible": {
+        "sat": true,
+        "check": false,
+        "overall": 5,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": 1,
+        "effective_maxtrace": 10,
+        "is_temporal": true,
+        "bitwidth": 4,
+        "maxseq": 5,
+        "milliseconds": 19,
+        "xml": "/home/goat/Code/PhD/Winter-Break-2026/Alloy4Fun Dataset/jaid_working_dataset/classified/trainStation_v1/solver_cache/b43da657ab4eab69c652178ef4d43bde11a687f3619f6dabad5f68e4957ba9c6/ODD_feasible.xml",
+        "student_value": true,
+        "oracle_value": true,
+        "context_value": true
+      },
+      "ODD_under": {
+        "sat": false,
+        "check": false,
+        "overall": 5,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": 1,
+        "effective_maxtrace": 10,
+        "is_temporal": true,
+        "bitwidth": 4,
+        "maxseq": 5,
+        "milliseconds": 87,
+        "xml": null
+      },
+      "ODD_over": {
+        "sat": false,
+        "check": false,
+        "overall": 5,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": 1,
+        "effective_maxtrace": 10,
+        "is_temporal": true,
+        "bitwidth": 4,
+        "maxseq": 5,
+        "milliseconds": 90,
+        "xml": null
+      },
+      "ODD_correct": {
+        "sat": false,
+        "check": true,
+        "overall": 5,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": 1,
+        "effective_maxtrace": 10,
+        "is_temporal": true,
+        "bitwidth": 4,
+        "maxseq": 5,
+        "milliseconds": 91,
+        "xml": null
+      }
+    },
+    "warnings": [
+      "Line 37 column 7 in /home/goat/Code/PhD/Winter-Break-2026/Alloy4Fun Dataset/jaid_working_dataset/classified/trainStation_v1/models/Jz67P8Gc3oQENANrK.als:\nThis variable is unused."
+    ]
+  }
+}

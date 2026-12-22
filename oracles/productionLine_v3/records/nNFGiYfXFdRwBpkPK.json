@@ -1,0 +1,113 @@
+{
+  "submission_id": "nNFGiYfXFdRwBpkPK",
+  "model": "productionLine_v3",
+  "invariant": "inv1",
+  "classification": "correct",
+  "prior_label": "dataset_correct",
+  "prior_label_matches": true,
+  "source": {
+    "source_file": "aTwuoJgesSd8hXXEP.json",
+    "source_line": 470,
+    "model": "productionLine_v3",
+    "decision": "keep",
+    "reason": "dataset_correct",
+    "invariant": "inv1",
+    "oracle_predicate": "inv1o",
+    "original_check": "check inv1 {\n\tinv1 iff inv1o\n} for 2",
+    "classification_basis": "recorded_original_check"
+  },
+  "context": "no none",
+  "scope_suffix": "for 2",
+  "original_body": "inv1 iff inv1o",
+  "original_command": "inv1",
+  "oracle": "inv1o",
+  "generated_model": "models/nNFGiYfXFdRwBpkPK.als",
+  "generated_sha256": "008eb249d2e3e0376e070fa26795cc025e18d1c957438028bf6b1b3e9999dd39",
+  "classified_model": "inv1/correct/nNFGiYfXFdRwBpkPK.als",
+  "solver_cache_key": "455be59cd34db8922a19184645ecf3f6ba18f3e00a69ff7fd00d63b27c5c21f5",
+  "solver_result": {
+    "status": "ok",
+    "solver": "sat4j",
+    "commands": {
+      "ODD_original": {
+        "sat": false,
+        "check": true,
+        "overall": 2,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 2,
+        "milliseconds": 4,
+        "xml": null
+      },
+      "ODD_feasible": {
+        "sat": true,
+        "check": false,
+        "overall": 2,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 2,
+        "milliseconds": 6,
+        "xml": "/home/goat/Code/PhD/Winter-Break-2026/Alloy4Fun Dataset/jaid_working_dataset/classified/productionLine_v3/solver_cache/455be59cd34db8922a19184645ecf3f6ba18f3e00a69ff7fd00d63b27c5c21f5/ODD_feasible.xml",
+        "student_value": true,
+        "oracle_value": true,
+        "context_value": true
+      },
+      "ODD_under": {
+        "sat": false,
+        "check": false,
+        "overall": 2,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 2,
+        "milliseconds": 4,
+        "xml": null
+      },
+      "ODD_over": {
+        "sat": false,
+        "check": false,
+        "overall": 2,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 2,
+        "milliseconds": 4,
+        "xml": null
+      },
+      "ODD_correct": {
+        "sat": false,
+        "check": true,
+        "overall": 2,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 2,
+        "milliseconds": 4,
+        "xml": null
+      }
+    },
+    "warnings": [
+      "Line 38 column 24 in /home/goat/Code/PhD/Winter-Break-2026/Alloy4Fun Dataset/jaid_working_dataset/classified/productionLine_v3/models/nNFGiYfXFdRwBpkPK.als:\nThe join operation here always yields an empty set.\nLeft type = {this/Worker}\nRight type = {this/Component->this/Workstation}",
+      "Line 38 column 47 in /home/goat/Code/PhD/Winter-Break-2026/Alloy4Fun Dataset/jaid_working_dataset/classified/productionLine_v3/models/nNFGiYfXFdRwBpkPK.als:\nThe join operation here always yields an empty set.\nLeft type = {this/Worker}\nRight type = {this/Component->this/Workstation}",
+      "Line 38 column 59 in /home/goat/Code/PhD/Winter-Break-2026/Alloy4Fun Dataset/jaid_working_dataset/classified/productionLine_v3/models/nNFGiYfXFdRwBpkPK.als:\nThe join operation here always yields an empty set.\nLeft type = {none}\nRight type = {this/Workstation->this/Worker}",
+      "Line 38 column 43 in /home/goat/Code/PhD/Winter-Break-2026/Alloy4Fun Dataset/jaid_working_dataset/classified/productionLine_v3/models/nNFGiYfXFdRwBpkPK.als:\nSubset operator is redundant, because the right subexpression is always empty.\nLeft type = {this/Worker}\nRight type = {none}"
+    ]
+  }
+}

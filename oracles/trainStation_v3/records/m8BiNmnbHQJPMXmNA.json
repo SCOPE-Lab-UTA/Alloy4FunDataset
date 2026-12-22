@@ -1,0 +1,110 @@
+{
+  "submission_id": "m8BiNmnbHQJPMXmNA",
+  "model": "trainStation_v3",
+  "invariant": "inv1",
+  "classification": "correct",
+  "prior_label": "dataset_correct",
+  "prior_label_matches": true,
+  "source": {
+    "source_file": "cXPP9QBPTYgTX6WJ6.json",
+    "source_line": 3910,
+    "model": "trainStation_v3",
+    "decision": "keep",
+    "reason": "dataset_correct",
+    "invariant": "inv1",
+    "oracle_predicate": "inv1o",
+    "original_check": "check inv1 {\n\tverifypre[no Signal and no succs,inv1,inv1o]\n} for 2",
+    "classification_basis": "recorded_original_check"
+  },
+  "context": "(some ThisShouldBeRejected iff ((inv1) and not (inv1o))) and (no Signal and no succs)",
+  "scope_suffix": "for 2",
+  "original_body": "verifypre[no Signal and no succs,inv1,inv1o]",
+  "original_command": "inv1",
+  "oracle": "inv1o",
+  "generated_model": "models/m8BiNmnbHQJPMXmNA.als",
+  "generated_sha256": "273da7550897ad60192f48a2fa9ec59a1ff8a324e51774a45723de6b3038e664",
+  "classified_model": "inv1/correct/m8BiNmnbHQJPMXmNA.als",
+  "solver_cache_key": "072fb292f4bb23b799dff87a744f769ca066b7b61e1dcd843ab596385aeb60e4",
+  "solver_result": {
+    "status": "ok",
+    "solver": "sat4j",
+    "commands": {
+      "ODD_original": {
+        "sat": false,
+        "check": true,
+        "overall": 2,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 2,
+        "milliseconds": 2,
+        "xml": null
+      },
+      "ODD_feasible": {
+        "sat": true,
+        "check": false,
+        "overall": 2,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 2,
+        "milliseconds": 4,
+        "xml": "/home/goat/Code/PhD/Winter-Break-2026/Alloy4Fun Dataset/jaid_working_dataset/classified/trainStation_v3/solver_cache/072fb292f4bb23b799dff87a744f769ca066b7b61e1dcd843ab596385aeb60e4/ODD_feasible.xml",
+        "student_value": true,
+        "oracle_value": true,
+        "context_value": true
+      },
+      "ODD_under": {
+        "sat": false,
+        "check": false,
+        "overall": 2,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 2,
+        "milliseconds": 2,
+        "xml": null
+      },
+      "ODD_over": {
+        "sat": false,
+        "check": false,
+        "overall": 2,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 2,
+        "milliseconds": 2,
+        "xml": null
+      },
+      "ODD_correct": {
+        "sat": false,
+        "check": true,
+        "overall": 2,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 2,
+        "milliseconds": 1,
+        "xml": null
+      }
+    },
+    "warnings": [
+      "Line 64 column 29 in /home/goat/Code/PhD/Winter-Break-2026/Alloy4Fun Dataset/jaid_working_dataset/classified/trainStation_v3/models/m8BiNmnbHQJPMXmNA.als:\nThe value of this expression does not contribute to the value of the parent.\nParent's relevant type = {this/Track->this/Semaphore}\nThis expression's type = {this/Track->this/Track}"
+    ]
+  }
+}

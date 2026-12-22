@@ -1,0 +1,77 @@
+{
+  "submission_id": "TLgJpkvuqxqiZ6dva",
+  "model": "productionLine_v1",
+  "invariant": "Inv4",
+  "classification": "overconstrained",
+  "prior_label": "dataset_incorrect",
+  "prior_label_matches": true,
+  "source": {
+    "source_file": "jyS8Bmceejj9pLbTW.json",
+    "source_line": 2022,
+    "model": "productionLine_v1",
+    "decision": "keep",
+    "reason": "dataset_incorrect",
+    "invariant": "Inv4",
+    "oracle_predicate": "Inv4o",
+    "original_check": "check Inv4OK {\n    (Inv1o and Inv2o and Inv3o and (some ShouldBeRejected iff (Inv4 and not Inv4o))) implies (Inv4 iff Inv4o)\n}",
+    "classification_basis": "recorded_original_check"
+  },
+  "scope": 3,
+  "context": "(Inv1o and Inv2o and Inv3o and (some ShouldBeRejected iff (Inv4 and not Inv4o)))",
+  "generated_model": "models/TLgJpkvuqxqiZ6dva.als",
+  "generated_sha256": "eb6767d436eae67f57da0405ab6367627af89a45b304906502e2919e92eecb60",
+  "solver_cache_key": "7e714d8b13f147784abefe8cdee9c4b17ca49139329805781ad8680be90dd9aa",
+  "solver_result": {
+    "status": "ok",
+    "solver": "sat4j",
+    "commands": {
+      "ODD_feasible": {
+        "sat": true,
+        "check": false,
+        "overall": 3,
+        "bitwidth": 4,
+        "maxseq": 3,
+        "milliseconds": 3,
+        "xml": "/home/goat/Code/PhD/Winter-Break-2026/Alloy4Fun Dataset/jaid_working_dataset/classified/productionLine_v1/solver_cache/7e714d8b13f147784abefe8cdee9c4b17ca49139329805781ad8680be90dd9aa/ODD_feasible.xml",
+        "student_value": false,
+        "oracle_value": false,
+        "context_value": true
+      },
+      "ODD_under": {
+        "sat": false,
+        "check": false,
+        "overall": 3,
+        "bitwidth": 4,
+        "maxseq": 3,
+        "milliseconds": 2,
+        "xml": null
+      },
+      "ODD_over": {
+        "sat": true,
+        "check": false,
+        "overall": 3,
+        "bitwidth": 4,
+        "maxseq": 3,
+        "milliseconds": 2,
+        "xml": "/home/goat/Code/PhD/Winter-Break-2026/Alloy4Fun Dataset/jaid_working_dataset/classified/productionLine_v1/solver_cache/7e714d8b13f147784abefe8cdee9c4b17ca49139329805781ad8680be90dd9aa/ODD_over.xml",
+        "student_value": false,
+        "oracle_value": true,
+        "context_value": true
+      },
+      "ODD_correct": {
+        "sat": true,
+        "check": true,
+        "overall": 3,
+        "bitwidth": 4,
+        "maxseq": 3,
+        "milliseconds": 2,
+        "xml": "/home/goat/Code/PhD/Winter-Break-2026/Alloy4Fun Dataset/jaid_working_dataset/classified/productionLine_v1/solver_cache/7e714d8b13f147784abefe8cdee9c4b17ca49139329805781ad8680be90dd9aa/ODD_correct.xml",
+        "student_value": false,
+        "oracle_value": true,
+        "context_value": true
+      }
+    },
+    "warnings": []
+  },
+  "classified_model": "Inv4/overconstrained/TLgJpkvuqxqiZ6dva.als"
+}

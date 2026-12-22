@@ -1,0 +1,111 @@
+{
+  "submission_id": "f8yuE5kz4cqD76Zes",
+  "model": "socialMedia_v2",
+  "invariant": "inv1",
+  "classification": "correct",
+  "prior_label": "dataset_correct",
+  "prior_label_matches": true,
+  "source": {
+    "source_file": "x3JXgWhJ3uti5Dzxz.json",
+    "source_line": 5716,
+    "model": "socialMedia_v2",
+    "decision": "keep",
+    "reason": "dataset_correct",
+    "invariant": "inv1",
+    "oracle_predicate": "inv1o",
+    "original_check": "check inv1 {\n\tverifypre[no follows+sees+suggested,inv1,inv1o]\n} for 3 ",
+    "classification_basis": "recorded_original_check"
+  },
+  "context": "(some ThisShouldBeRejected iff ((inv1) and not (inv1o))) and (no follows+sees+suggested)",
+  "scope_suffix": "for 3",
+  "original_body": "verifypre[no follows+sees+suggested,inv1,inv1o]",
+  "original_command": "inv1",
+  "oracle": "inv1o",
+  "generated_model": "models/f8yuE5kz4cqD76Zes.als",
+  "generated_sha256": "681611bc8e39c61144f6b7f9c94be3451b3953e4c18322354107adc8f264a890",
+  "classified_model": "inv1/correct/f8yuE5kz4cqD76Zes.als",
+  "solver_cache_key": "e6267ebde866499ac50a77f9f3c9090967042f5d3455bac070b3134973c267df",
+  "solver_result": {
+    "status": "ok",
+    "solver": "sat4j",
+    "commands": {
+      "ODD_original": {
+        "sat": false,
+        "check": true,
+        "overall": 3,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 3,
+        "milliseconds": 1,
+        "xml": null
+      },
+      "ODD_feasible": {
+        "sat": true,
+        "check": false,
+        "overall": 3,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 3,
+        "milliseconds": 2,
+        "xml": "/home/goat/Code/PhD/Winter-Break-2026/Alloy4Fun Dataset/jaid_working_dataset/classified/socialMedia_v2/solver_cache/e6267ebde866499ac50a77f9f3c9090967042f5d3455bac070b3134973c267df/ODD_feasible.xml",
+        "student_value": true,
+        "oracle_value": true,
+        "context_value": true
+      },
+      "ODD_under": {
+        "sat": false,
+        "check": false,
+        "overall": 3,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 3,
+        "milliseconds": 1,
+        "xml": null
+      },
+      "ODD_over": {
+        "sat": false,
+        "check": false,
+        "overall": 3,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 3,
+        "milliseconds": 1,
+        "xml": null
+      },
+      "ODD_correct": {
+        "sat": false,
+        "check": true,
+        "overall": 3,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 3,
+        "milliseconds": 1,
+        "xml": null
+      }
+    },
+    "warnings": [
+      "Line 36 column 49 in /home/goat/Code/PhD/Winter-Break-2026/Alloy4Fun Dataset/jaid_working_dataset/classified/socialMedia_v2/models/f8yuE5kz4cqD76Zes.als:\nThe join operation here always yields an empty set.\nLeft type = {this/Photo}\nRight type = {this/User->this/Photo}",
+      "Line 36 column 45 in /home/goat/Code/PhD/Winter-Break-2026/Alloy4Fun Dataset/jaid_working_dataset/classified/socialMedia_v2/models/f8yuE5kz4cqD76Zes.als:\nSubset operator is redundant, because the right subexpression is always empty.\nLeft type = {this/User}\nRight type = {none}"
+    ]
+  }
+}

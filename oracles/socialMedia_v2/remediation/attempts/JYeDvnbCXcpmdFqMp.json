@@ -1,0 +1,142 @@
+{
+  "submission_id": "JYeDvnbCXcpmdFqMp",
+  "initial_classification": "unresolved",
+  "new_classification": "correct",
+  "projection": {
+    "selected_predicate": "inv8",
+    "reachable_definitions": [
+      "inv1o",
+      "inv2o",
+      "inv3o",
+      "inv4o",
+      "inv5o",
+      "inv6o",
+      "inv7o",
+      "inv8",
+      "inv8o",
+      "verify",
+      "verifypre"
+    ],
+    "omitted_unreferenced_bodies": [
+      {
+        "predicate": "inv1",
+        "original_body": "\n\t// Every image is posted by one user.\n\tall p: Photo | one u: User | p in u.posts\n",
+        "original_body_sha256": "c8b8336796991cd578f1ab98c4e2a80eae723480b6e3c695e76a6240a8fe1d0a"
+      },
+      {
+        "predicate": "inv2",
+        "original_body": "\n\t// Users cannot follow themselves.\n\tall u:User | u not in u.follows\n",
+        "original_body_sha256": "cb8250a11c0eaa8b3d6564804ced05cd0051b280d5c8ee6c5aa635db86603e58"
+      },
+      {
+        "predicate": "inv3",
+        "original_body": "\n\t// Users can see ads posted by everyone, \n\t// but only see non ads posted by followed users\n\tall u: User, p: Photo | (p in u.sees => (p in u.follows.posts or p in Ad))\n",
+        "original_body_sha256": "07fee32a5a7672ca29a66187f32d28cbf1cbf3bffa16eb75c805ed7e1154ce40"
+      },
+      {
+        "predicate": "inv4",
+        "original_body": "\n\t// If a user posts an ad then all its posts should be labeled as ads. \n\tall u:User | (some a: Ad | a in u.posts) implies (all p: u.posts | p in Ad)\n",
+        "original_body_sha256": "52309cdc74411325e4c30cf356c6513015109b652f94129cbd0242fef0197f9e"
+      },
+      {
+        "predicate": "inv5",
+        "original_body": "\n\t// Influencers are followed by everyone else.\n\tall disjoint u, i: User | i in Influencer implies i in u.follows\n",
+        "original_body_sha256": "e08c84892fc4d2ffa62eb7dd2f30d2275d9b8e307b3156e8135eb138aba20041"
+      },
+      {
+        "predicate": "inv6",
+        "original_body": "\n\t// Influencers post every day.\n\tall i:Influencer, d:Day | some p:i.posts | p.date = d\n",
+        "original_body_sha256": "936c6bbb21bc4c12268e24a3792b0584802a9946bbab38ddb9ce4e8249a67343"
+      },
+      {
+        "predicate": "inv7",
+        "original_body": "\n\t// Suggested are other users followed by followed users, but not yet followed.\n\tall u:User | u.suggested = (u.follows.follows - u.follows - u)\n",
+        "original_body_sha256": "a9fb54321c2281478ed1ff1506bb45d62e21f5e45e9639006d0dc656b918b8b1"
+      }
+    ],
+    "original_code_sha256": "4323294f405adeb8197f284a471f939d5fb171f21247a8e8e5e8fb20903e0ef6",
+    "projected_code_sha256": "fd016230f6768f03beffc6ae3e245733f1f3acec90614cfa60861115dd223e31",
+    "base_and_selected_answer_unchanged": true
+  },
+  "result": {
+    "status": "ok",
+    "solver": "sat4j",
+    "commands": {
+      "ODD_original": {
+        "sat": false,
+        "check": true,
+        "overall": 3,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 3,
+        "milliseconds": 25,
+        "xml": null
+      },
+      "ODD_feasible": {
+        "sat": true,
+        "check": false,
+        "overall": 3,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 3,
+        "milliseconds": 13,
+        "xml": "/home/goat/Code/PhD/Winter-Break-2026/Alloy4Fun Dataset/jaid_working_dataset/classified/socialMedia_v2/remediation/solver_cache/8bd9746d1fe650bd810f44ca81ad2b06d36e4f824ad938dd960e537c0ce4bb85/ODD_feasible.xml",
+        "student_value": false,
+        "oracle_value": false,
+        "context_value": true
+      },
+      "ODD_under": {
+        "sat": false,
+        "check": false,
+        "overall": 3,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 3,
+        "milliseconds": 10,
+        "xml": null
+      },
+      "ODD_over": {
+        "sat": false,
+        "check": false,
+        "overall": 3,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 3,
+        "milliseconds": 8,
+        "xml": null
+      },
+      "ODD_correct": {
+        "sat": false,
+        "check": true,
+        "overall": 3,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 3,
+        "milliseconds": 10,
+        "xml": null
+      }
+    },
+    "warnings": []
+  },
+  "seconds": 0.09
+}

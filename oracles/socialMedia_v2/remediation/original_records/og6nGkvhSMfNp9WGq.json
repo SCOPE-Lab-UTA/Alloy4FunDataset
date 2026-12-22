@@ -1,0 +1,33 @@
+{
+  "submission_id": "og6nGkvhSMfNp9WGq",
+  "model": "socialMedia_v2",
+  "invariant": "inv1",
+  "classification": "unresolved",
+  "prior_label": "dataset_correct",
+  "prior_label_matches": null,
+  "source": {
+    "source_file": "x3JXgWhJ3uti5Dzxz.json",
+    "source_line": 22701,
+    "model": "socialMedia_v2",
+    "decision": "keep",
+    "reason": "dataset_correct",
+    "invariant": "inv1",
+    "oracle_predicate": "inv1o",
+    "original_check": "check inv1 {\n\tverifypre[no follows+sees+suggested,inv1,inv1o]\n} for 3 ",
+    "classification_basis": "recorded_original_check"
+  },
+  "context": "(some ThisShouldBeRejected iff ((inv1) and not (inv1o))) and (no follows+sees+suggested)",
+  "scope_suffix": "for 3",
+  "original_body": "verifypre[no follows+sees+suggested,inv1,inv1o]",
+  "original_command": "inv1",
+  "oracle": "inv1o",
+  "generated_model": "models/og6nGkvhSMfNp9WGq.als",
+  "generated_sha256": "ff1d06c3e6a73cc404111d8646bb18eb4ad552b64e251b800e1dbc9873021cfe",
+  "classified_model": "inv1/unresolved/og6nGkvhSMfNp9WGq.als",
+  "solver_cache_key": "94bb02338e32c909cf3e1fe3159f608ce32f365ce2a6d4b97e5fee0c21cd8526",
+  "solver_result": {
+    "status": "error",
+    "error_type": "edu.mit.csail.sdg.alloy4.ErrorSyntax",
+    "message": "Syntax error in /home/goat/Code/PhD/Winter-Break-2026/Alloy4Fun Dataset/jaid_working_dataset/classified/socialMedia_v2/models/og6nGkvhSMfNp9WGq.als at line 50 column 2:\nThere are 38 possible tokens that can appear here:\n! # ( * @ Int NAME NUMBER STRING String ^ after all always before disj eventually fun historically iden int let lone no none once one pred seq set some steps sum this univ { } ~ "
+  }
+}

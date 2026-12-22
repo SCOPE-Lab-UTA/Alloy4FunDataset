@@ -1,0 +1,111 @@
+{
+  "submission_id": "f2qPcY2dDvqWNEaSi",
+  "model": "trainStation_v3",
+  "invariant": "inv2",
+  "classification": "correct",
+  "prior_label": "dataset_correct",
+  "prior_label_matches": true,
+  "source": {
+    "source_file": "cXPP9QBPTYgTX6WJ6.json",
+    "source_line": 604,
+    "model": "trainStation_v3",
+    "decision": "keep",
+    "reason": "dataset_correct",
+    "invariant": "inv2",
+    "oracle_predicate": "inv2o",
+    "original_check": "check inv2 {\n\tverifypre[no succs and inv1o,inv2,inv2o]\n} for 2",
+    "classification_basis": "recorded_original_check"
+  },
+  "context": "(some ThisShouldBeRejected iff ((inv2) and not (inv2o))) and (no succs and inv1o)",
+  "scope_suffix": "for 2",
+  "original_body": "verifypre[no succs and inv1o,inv2,inv2o]",
+  "original_command": "inv2",
+  "oracle": "inv2o",
+  "generated_model": "models/f2qPcY2dDvqWNEaSi.als",
+  "generated_sha256": "e1edcd461d71f9e88682056d3b6502501e57c22d6eb220c3257dcfbf36b8ff7b",
+  "classified_model": "inv2/correct/f2qPcY2dDvqWNEaSi.als",
+  "solver_cache_key": "cc900b65cea1a3368c8ad77c8c786401f45cce46ea98e1a161e9d3d15098427e",
+  "solver_result": {
+    "status": "ok",
+    "solver": "sat4j",
+    "commands": {
+      "ODD_original": {
+        "sat": false,
+        "check": true,
+        "overall": 2,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 2,
+        "milliseconds": 3,
+        "xml": null
+      },
+      "ODD_feasible": {
+        "sat": true,
+        "check": false,
+        "overall": 2,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 2,
+        "milliseconds": 2,
+        "xml": "/home/goat/Code/PhD/Winter-Break-2026/Alloy4Fun Dataset/jaid_working_dataset/classified/trainStation_v3/solver_cache/cc900b65cea1a3368c8ad77c8c786401f45cce46ea98e1a161e9d3d15098427e/ODD_feasible.xml",
+        "student_value": true,
+        "oracle_value": true,
+        "context_value": true
+      },
+      "ODD_under": {
+        "sat": false,
+        "check": false,
+        "overall": 2,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 2,
+        "milliseconds": 3,
+        "xml": null
+      },
+      "ODD_over": {
+        "sat": false,
+        "check": false,
+        "overall": 2,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 2,
+        "milliseconds": 3,
+        "xml": null
+      },
+      "ODD_correct": {
+        "sat": false,
+        "check": true,
+        "overall": 2,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 2,
+        "milliseconds": 3,
+        "xml": null
+      }
+    },
+    "warnings": [
+      "Line 18 column 21 in /home/goat/Code/PhD/Winter-Break-2026/Alloy4Fun Dataset/jaid_working_dataset/classified/trainStation_v3/models/f2qPcY2dDvqWNEaSi.als:\nSubset operator is redundant, because the left and right subexpressions are always disjoint.\nLeft type = {this/Signal}\nRight type = {this/Track}",
+      "Line 18 column 36 in /home/goat/Code/PhD/Winter-Break-2026/Alloy4Fun Dataset/jaid_working_dataset/classified/trainStation_v3/models/f2qPcY2dDvqWNEaSi.als:\nSubset operator is redundant, because the left and right subexpressions are always disjoint.\nLeft type = {this/Signal}\nRight type = {this/Track}"
+    ]
+  }
+}

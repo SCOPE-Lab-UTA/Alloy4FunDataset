@@ -1,0 +1,110 @@
+{
+  "submission_id": "eyzbwLPiy3rr8oPBu",
+  "model": "productionLine_v3",
+  "invariant": "inv2",
+  "classification": "correct",
+  "prior_label": "dataset_correct",
+  "prior_label_matches": true,
+  "source": {
+    "source_file": "aTwuoJgesSd8hXXEP.json",
+    "source_line": 3596,
+    "model": "productionLine_v3",
+    "decision": "keep",
+    "reason": "dataset_correct",
+    "invariant": "inv2",
+    "oracle_predicate": "inv2o",
+    "original_check": "check inv2 {\n\tinv1o implies\n\t(inv2 iff inv2o)\n} for 2",
+    "classification_basis": "recorded_original_check"
+  },
+  "context": "inv1o",
+  "scope_suffix": "for 2",
+  "original_body": "inv1o implies\n\t(inv2 iff inv2o)",
+  "original_command": "inv2",
+  "oracle": "inv2o",
+  "generated_model": "models/eyzbwLPiy3rr8oPBu.als",
+  "generated_sha256": "390b8d83df11e0058934d108a44118c3c7bd0dbec0e3c383b4a1f7f4d6985b74",
+  "classified_model": "inv2/correct/eyzbwLPiy3rr8oPBu.als",
+  "solver_cache_key": "f9d0fee1a4d1402b8ae9c4929972398947d7319f34b0b0389a995104372e3e8a",
+  "solver_result": {
+    "status": "ok",
+    "solver": "sat4j",
+    "commands": {
+      "ODD_original": {
+        "sat": false,
+        "check": true,
+        "overall": 2,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 2,
+        "milliseconds": 2,
+        "xml": null
+      },
+      "ODD_feasible": {
+        "sat": true,
+        "check": false,
+        "overall": 2,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 2,
+        "milliseconds": 3,
+        "xml": "/home/goat/Code/PhD/Winter-Break-2026/Alloy4Fun Dataset/jaid_working_dataset/classified/productionLine_v3/solver_cache/f9d0fee1a4d1402b8ae9c4929972398947d7319f34b0b0389a995104372e3e8a/ODD_feasible.xml",
+        "student_value": false,
+        "oracle_value": false,
+        "context_value": true
+      },
+      "ODD_under": {
+        "sat": false,
+        "check": false,
+        "overall": 2,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 2,
+        "milliseconds": 2,
+        "xml": null
+      },
+      "ODD_over": {
+        "sat": false,
+        "check": false,
+        "overall": 2,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 2,
+        "milliseconds": 3,
+        "xml": null
+      },
+      "ODD_correct": {
+        "sat": false,
+        "check": true,
+        "overall": 2,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 2,
+        "milliseconds": 2,
+        "xml": null
+      }
+    },
+    "warnings": [
+      "Line 56 column 8 in /home/goat/Code/PhD/Winter-Break-2026/Alloy4Fun Dataset/jaid_working_dataset/classified/productionLine_v3/models/eyzbwLPiy3rr8oPBu.als:\nThis variable is unused."
+    ]
+  }
+}

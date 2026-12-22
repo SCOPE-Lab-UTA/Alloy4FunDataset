@@ -1,0 +1,110 @@
+{
+  "submission_id": "iSyTdDhnNav6oYu2x",
+  "model": "socialMedia_v2",
+  "invariant": "inv7",
+  "classification": "correct",
+  "prior_label": "dataset_correct",
+  "prior_label_matches": true,
+  "source": {
+    "source_file": "x3JXgWhJ3uti5Dzxz.json",
+    "source_line": 20862,
+    "model": "socialMedia_v2",
+    "decision": "keep",
+    "reason": "dataset_correct",
+    "invariant": "inv7",
+    "oracle_predicate": "inv7o",
+    "original_check": "check inv7 {\n\tverifypre[inv1o and inv2o and inv3o and inv4o and inv5o and inv6o,inv7,inv7o]\n} for 4",
+    "classification_basis": "recorded_original_check"
+  },
+  "context": "(some ThisShouldBeRejected iff ((inv7) and not (inv7o))) and (inv1o and inv2o and inv3o and inv4o and inv5o and inv6o)",
+  "scope_suffix": "for 4",
+  "original_body": "verifypre[inv1o and inv2o and inv3o and inv4o and inv5o and inv6o,inv7,inv7o]",
+  "original_command": "inv7",
+  "oracle": "inv7o",
+  "generated_model": "models/iSyTdDhnNav6oYu2x.als",
+  "generated_sha256": "fd4d8e4890fd46a934e8215a88c03b901fc9d5d0a563108692d79de2f637f20f",
+  "classified_model": "inv7/correct/iSyTdDhnNav6oYu2x.als",
+  "solver_cache_key": "729a43164f880f2029f4be87c2d5e70833255ae05d411566dab4f903f1c725f4",
+  "solver_result": {
+    "status": "ok",
+    "solver": "sat4j",
+    "commands": {
+      "ODD_original": {
+        "sat": false,
+        "check": true,
+        "overall": 4,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 4,
+        "milliseconds": 1,
+        "xml": null
+      },
+      "ODD_feasible": {
+        "sat": true,
+        "check": false,
+        "overall": 4,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 4,
+        "milliseconds": 2,
+        "xml": "/home/goat/Code/PhD/Winter-Break-2026/Alloy4Fun Dataset/jaid_working_dataset/classified/socialMedia_v2/solver_cache/729a43164f880f2029f4be87c2d5e70833255ae05d411566dab4f903f1c725f4/ODD_feasible.xml",
+        "student_value": true,
+        "oracle_value": true,
+        "context_value": true
+      },
+      "ODD_under": {
+        "sat": false,
+        "check": false,
+        "overall": 4,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 4,
+        "milliseconds": 2,
+        "xml": null
+      },
+      "ODD_over": {
+        "sat": false,
+        "check": false,
+        "overall": 4,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 4,
+        "milliseconds": 2,
+        "xml": null
+      },
+      "ODD_correct": {
+        "sat": false,
+        "check": true,
+        "overall": 4,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 4,
+        "milliseconds": 1,
+        "xml": null
+      }
+    },
+    "warnings": [
+      "Line 68 column 73 in /home/goat/Code/PhD/Winter-Break-2026/Alloy4Fun Dataset/jaid_working_dataset/classified/socialMedia_v2/models/iSyTdDhnNav6oYu2x.als:\nSubset operator is redundant, because the left and right subexpressions are always disjoint.\nLeft type = {this/User}\nRight type = {this/Ad}"
+    ]
+  }
+}

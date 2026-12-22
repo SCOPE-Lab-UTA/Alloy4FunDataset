@@ -1,0 +1,8 @@
+{
+  "script_sha256": "10e8c8910eb28f64b549c88abb41c42240f7fefd013abb4bebac00a440abd129",
+  "first_pass_manifest_sha256": "69c607c76acbefd955f7914520b85ab27d6ee82e6573324a2c4c1f38a81fe7f3",
+  "helper_sha256": "20d29b1909a5244e387be6c255b7c9eef06a6e5c3d3c13c9b997574f5780c6a0",
+  "jar_sha256": "6b8c1cb5bc93bedfc7c61435c4e1ab6e688a242dc702a394628d9a9801edb78d",
+  "timeout": 120.0,
+  "method": "Retry timeouts; for static parse/type failures omit only unreferenced exercise predicate bodies. Selected answer, signatures, relations, facts, oracles and bounds are unchanged."
+}

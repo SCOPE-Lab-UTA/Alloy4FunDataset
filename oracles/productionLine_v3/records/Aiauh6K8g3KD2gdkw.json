@@ -1,0 +1,110 @@
+{
+  "submission_id": "Aiauh6K8g3KD2gdkw",
+  "model": "productionLine_v3",
+  "invariant": "inv5",
+  "classification": "correct",
+  "prior_label": "dataset_correct",
+  "prior_label_matches": true,
+  "source": {
+    "source_file": "aTwuoJgesSd8hXXEP.json",
+    "source_line": 1711,
+    "model": "productionLine_v3",
+    "decision": "keep",
+    "reason": "dataset_correct",
+    "invariant": "inv5",
+    "oracle_predicate": "inv5o",
+    "original_check": "check inv5 {\n\tinv1o and inv2o and inv3o and inv4o implies\n\t(inv5 iff inv5o)\n} for 3",
+    "classification_basis": "recorded_original_check"
+  },
+  "context": "inv1o and inv2o and inv3o and inv4o",
+  "scope_suffix": "for 3",
+  "original_body": "inv1o and inv2o and inv3o and inv4o implies\n\t(inv5 iff inv5o)",
+  "original_command": "inv5",
+  "oracle": "inv5o",
+  "generated_model": "models/Aiauh6K8g3KD2gdkw.als",
+  "generated_sha256": "b895123333cf801f97b709ac22ed1ac699f7b524a1d2389e4f2d7520a40a8358",
+  "classified_model": "inv5/correct/Aiauh6K8g3KD2gdkw.als",
+  "solver_cache_key": "9c356da427cf650b21dc0de77dc7a4162be6f129a4976ac593ec801c6a256811",
+  "solver_result": {
+    "status": "ok",
+    "solver": "sat4j",
+    "commands": {
+      "ODD_original": {
+        "sat": false,
+        "check": true,
+        "overall": 3,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 3,
+        "milliseconds": 3,
+        "xml": null
+      },
+      "ODD_feasible": {
+        "sat": true,
+        "check": false,
+        "overall": 3,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 3,
+        "milliseconds": 4,
+        "xml": "/home/goat/Code/PhD/Winter-Break-2026/Alloy4Fun Dataset/jaid_working_dataset/classified/productionLine_v3/solver_cache/9c356da427cf650b21dc0de77dc7a4162be6f129a4976ac593ec801c6a256811/ODD_feasible.xml",
+        "student_value": true,
+        "oracle_value": true,
+        "context_value": true
+      },
+      "ODD_under": {
+        "sat": false,
+        "check": false,
+        "overall": 3,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 3,
+        "milliseconds": 3,
+        "xml": null
+      },
+      "ODD_over": {
+        "sat": false,
+        "check": false,
+        "overall": 3,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 3,
+        "milliseconds": 3,
+        "xml": null
+      },
+      "ODD_correct": {
+        "sat": false,
+        "check": true,
+        "overall": 3,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 3,
+        "milliseconds": 3,
+        "xml": null
+      }
+    },
+    "warnings": [
+      "Line 52 column 22 in /home/goat/Code/PhD/Winter-Break-2026/Alloy4Fun Dataset/jaid_working_dataset/classified/productionLine_v3/models/Aiauh6K8g3KD2gdkw.als:\n- is irrelevant since the right expression is redundant.\nParent's relevant type = {this/Component}\nLeft type = {this/Component}\nRight type = {this/Material}"
+    ]
+  }
+}

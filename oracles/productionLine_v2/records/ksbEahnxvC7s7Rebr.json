@@ -1,0 +1,111 @@
+{
+  "submission_id": "ksbEahnxvC7s7Rebr",
+  "model": "productionLine_v2",
+  "invariant": "inv7",
+  "classification": "correct",
+  "prior_label": "dataset_correct",
+  "prior_label_matches": true,
+  "source": {
+    "source_file": "bNCCf9FMRZoxqobfX.json",
+    "source_line": 3920,
+    "model": "productionLine_v2",
+    "decision": "keep",
+    "reason": "dataset_correct",
+    "invariant": "inv7",
+    "oracle_predicate": "inv7o",
+    "original_check": "check inv7 {\n\tinv1o and inv2o and inv3o and inv4o and inv5o and inv6o implies\n\t(inv7 iff inv7o)\n} for 3",
+    "classification_basis": "recorded_original_check"
+  },
+  "context": "inv1o and inv2o and inv3o and inv4o and inv5o and inv6o",
+  "scope_suffix": "for 3",
+  "original_body": "inv1o and inv2o and inv3o and inv4o and inv5o and inv6o implies\n\t(inv7 iff inv7o)",
+  "original_command": "inv7",
+  "oracle": "inv7o",
+  "generated_model": "models/ksbEahnxvC7s7Rebr.als",
+  "generated_sha256": "12a4308c496d39ad199e1b642bbbd7d33237a3867f24069b6ef2f077f726de48",
+  "classified_model": "inv7/correct/ksbEahnxvC7s7Rebr.als",
+  "solver_cache_key": "149b95776010d1dc47cbf88814208ed7d553275e22c14ca563c3a81d2078c51d",
+  "solver_result": {
+    "status": "ok",
+    "solver": "sat4j",
+    "commands": {
+      "ODD_original": {
+        "sat": false,
+        "check": true,
+        "overall": 3,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 3,
+        "milliseconds": 3,
+        "xml": null
+      },
+      "ODD_feasible": {
+        "sat": true,
+        "check": false,
+        "overall": 3,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 3,
+        "milliseconds": 4,
+        "xml": "/home/goat/Code/PhD/Winter-Break-2026/Alloy4Fun Dataset/jaid_working_dataset/classified/productionLine_v2/solver_cache/149b95776010d1dc47cbf88814208ed7d553275e22c14ca563c3a81d2078c51d/ODD_feasible.xml",
+        "student_value": true,
+        "oracle_value": true,
+        "context_value": true
+      },
+      "ODD_under": {
+        "sat": false,
+        "check": false,
+        "overall": 3,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 3,
+        "milliseconds": 3,
+        "xml": null
+      },
+      "ODD_over": {
+        "sat": false,
+        "check": false,
+        "overall": 3,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 3,
+        "milliseconds": 3,
+        "xml": null
+      },
+      "ODD_correct": {
+        "sat": false,
+        "check": true,
+        "overall": 3,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 3,
+        "milliseconds": 3,
+        "xml": null
+      }
+    },
+    "warnings": [
+      "Line 74 column 73 in /home/goat/Code/PhD/Winter-Break-2026/Alloy4Fun Dataset/jaid_working_dataset/classified/productionLine_v2/models/ksbEahnxvC7s7Rebr.als:\nThe join operation here always yields an empty set.\nLeft type = {this/Human}\nRight type = {this/Component->this/Workstation}",
+      "Line 74 column 70 in /home/goat/Code/PhD/Winter-Break-2026/Alloy4Fun Dataset/jaid_working_dataset/classified/productionLine_v2/models/ksbEahnxvC7s7Rebr.als:\n& is irrelevant because the two subexpressions are always disjoint.\nLeft type = {this/Workstation}\nRight type = {none}"
+    ]
+  }
+}

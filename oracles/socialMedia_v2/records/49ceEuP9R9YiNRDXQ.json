@@ -1,0 +1,113 @@
+{
+  "submission_id": "49ceEuP9R9YiNRDXQ",
+  "model": "socialMedia_v2",
+  "invariant": "inv1",
+  "classification": "correct",
+  "prior_label": "dataset_correct",
+  "prior_label_matches": true,
+  "source": {
+    "source_file": "x3JXgWhJ3uti5Dzxz.json",
+    "source_line": 17056,
+    "model": "socialMedia_v2",
+    "decision": "keep",
+    "reason": "dataset_correct",
+    "invariant": "inv1",
+    "oracle_predicate": "inv1o",
+    "original_check": "check inv1 {\n\tverifypre[no follows+sees+suggested,inv1,inv1o]\n} for 3 ",
+    "classification_basis": "recorded_original_check"
+  },
+  "context": "(some ThisShouldBeRejected iff ((inv1) and not (inv1o))) and (no follows+sees+suggested)",
+  "scope_suffix": "for 3",
+  "original_body": "verifypre[no follows+sees+suggested,inv1,inv1o]",
+  "original_command": "inv1",
+  "oracle": "inv1o",
+  "generated_model": "models/49ceEuP9R9YiNRDXQ.als",
+  "generated_sha256": "ce2bd4a1c34df83a0769ab4fd91977f96f5e963cf79ce212bc97c44a828d84fc",
+  "classified_model": "inv1/correct/49ceEuP9R9YiNRDXQ.als",
+  "solver_cache_key": "1f36e5f848fc92d890d8de005462d431f3efacb0f4f880a25aac4e3a0ae62d7f",
+  "solver_result": {
+    "status": "ok",
+    "solver": "sat4j",
+    "commands": {
+      "ODD_original": {
+        "sat": false,
+        "check": true,
+        "overall": 3,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 3,
+        "milliseconds": 2,
+        "xml": null
+      },
+      "ODD_feasible": {
+        "sat": true,
+        "check": false,
+        "overall": 3,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 3,
+        "milliseconds": 1,
+        "xml": "/home/goat/Code/PhD/Winter-Break-2026/Alloy4Fun Dataset/jaid_working_dataset/classified/socialMedia_v2/solver_cache/1f36e5f848fc92d890d8de005462d431f3efacb0f4f880a25aac4e3a0ae62d7f/ODD_feasible.xml",
+        "student_value": true,
+        "oracle_value": true,
+        "context_value": true
+      },
+      "ODD_under": {
+        "sat": false,
+        "check": false,
+        "overall": 3,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 3,
+        "milliseconds": 1,
+        "xml": null
+      },
+      "ODD_over": {
+        "sat": false,
+        "check": false,
+        "overall": 3,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 3,
+        "milliseconds": 1,
+        "xml": null
+      },
+      "ODD_correct": {
+        "sat": false,
+        "check": true,
+        "overall": 3,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 3,
+        "milliseconds": 2,
+        "xml": null
+      }
+    },
+    "warnings": [
+      "Line 76 column 43 in /home/goat/Code/PhD/Winter-Break-2026/Alloy4Fun Dataset/jaid_working_dataset/classified/socialMedia_v2/models/WjSBFPgWnmjXGWxqh.als:\nThe join operation here always yields an empty set.\nLeft type = {this/Ad}\nRight type = {this/User->this/Photo}",
+      "Line 76 column 40 in /home/goat/Code/PhD/Winter-Break-2026/Alloy4Fun Dataset/jaid_working_dataset/classified/socialMedia_v2/models/WjSBFPgWnmjXGWxqh.als:\n& is irrelevant because the two subexpressions are always disjoint.\nLeft type = {this/User}\nRight type = {none}",
+      "Line 76 column 73 in /home/goat/Code/PhD/Winter-Break-2026/Alloy4Fun Dataset/jaid_working_dataset/classified/socialMedia_v2/models/WjSBFPgWnmjXGWxqh.als:\nThe join operation here always yields an empty set.\nLeft type = {this/Ad}\nRight type = {this/User->this/Photo}",
+      "Line 76 column 70 in /home/goat/Code/PhD/Winter-Break-2026/Alloy4Fun Dataset/jaid_working_dataset/classified/socialMedia_v2/models/WjSBFPgWnmjXGWxqh.als:\n& is irrelevant because the two subexpressions are always disjoint.\nLeft type = {this/User}\nRight type = {none}"
+    ]
+  }
+}

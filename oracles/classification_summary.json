@@ -1,0 +1,131 @@
+{
+  "total_input_records": 46699,
+  "generated_als_records": 46699,
+  "all_model_classification_counts": {
+    "underconstrained": 9302,
+    "both": 10872,
+    "correct": 19780,
+    "overconstrained": 6745
+  },
+  "remaining_model_input_records": 45291,
+  "remaining_model_classification_counts": {
+    "correct": 19200,
+    "both": 10685,
+    "overconstrained": 6485,
+    "underconstrained": 8921
+  },
+  "groups": {
+    "productionLine_v1": {
+      "dataset_versions": [
+        "productionLine_v1"
+      ],
+      "total_records": 1408,
+      "classification_counts": {
+        "underconstrained": 381,
+        "both": 187,
+        "correct": 580,
+        "overconstrained": 260
+      }
+    },
+    "productionLine_v2": {
+      "dataset_versions": [
+        "productionLine_v2"
+      ],
+      "total_records": 4951,
+      "classification_counts": {
+        "correct": 2227,
+        "both": 746,
+        "overconstrained": 736,
+        "underconstrained": 1242
+      }
+    },
+    "productionLine_v3": {
+      "dataset_versions": [
+        "productionLine_v3"
+      ],
+      "total_records": 2746,
+      "classification_counts": {
+        "both": 572,
+        "correct": 1131,
+        "underconstrained": 760,
+        "overconstrained": 283
+      }
+    },
+    "socialMedia": {
+      "dataset_versions": [
+        "socialMedia_v2"
+      ],
+      "total_records": 18494,
+      "classification_counts": {
+        "underconstrained": 3129,
+        "correct": 7723,
+        "overconstrained": 3107,
+        "both": 4535
+      }
+    },
+    "trainStation_fol": {
+      "dataset_versions": [
+        "trainStation_v3"
+      ],
+      "total_records": 6807,
+      "classification_counts": {
+        "correct": 2492,
+        "underconstrained": 1678,
+        "both": 1742,
+        "overconstrained": 895
+      }
+    },
+    "trainStation_ltl": {
+      "dataset_versions": [
+        "trainStation_v1"
+      ],
+      "total_records": 994,
+      "classification_counts": {
+        "correct": 193,
+        "both": 357,
+        "overconstrained": 212,
+        "underconstrained": 232
+      }
+    },
+    "trash_fol": {
+      "dataset_versions": [
+        "trash_fol"
+      ],
+      "total_records": 2928,
+      "classification_counts": {
+        "correct": 1997,
+        "both": 394,
+        "underconstrained": 313,
+        "overconstrained": 224
+      }
+    },
+    "trash_ltl": {
+      "dataset_versions": [
+        "trash_ltl"
+      ],
+      "total_records": 4897,
+      "classification_counts": {
+        "underconstrained": 977,
+        "both": 1670,
+        "correct": 1595,
+        "overconstrained": 655
+      }
+    },
+    "trash_rl": {
+      "dataset_versions": [
+        "trash_rl"
+      ],
+      "total_records": 3474,
+      "classification_counts": {
+        "both": 669,
+        "underconstrained": 590,
+        "correct": 1842,
+        "overconstrained": 373
+      }
+    }
+  },
+  "unresolved_records": 0,
+  "verified_sat_xml_files": 107960,
+  "verification": "Every input ID has exactly one classified/unresolved .als file and result. Generated-file hashes, categorical folder membership, recorded solver outcomes, SAT XML references, refinement audits, and manual-verification evidence were checked. Every resolved label agrees with its prior correct/incorrect label.",
+  "note": "Bounds and assumptions come from each original exercise check. The 714 pending manual-review records are outside this accepted-input collection. At the user\u2019s direction, three before submissions and ten disjoint submissions were excluded. See manual_verification_13/discarded_before and manual_verification_13/discarded_disjoint for the archived records."
+}

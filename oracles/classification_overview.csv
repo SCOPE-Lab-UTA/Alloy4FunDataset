@@ -1,0 +1,10 @@
+model_group,total_records,correct,underconstrained,overconstrained,both,unresolved
+productionLine_v1,1408,580,381,260,187,0
+productionLine_v2,4951,2227,1242,736,746,0
+productionLine_v3,2746,1131,760,283,572,0
+socialMedia,18494,7723,3129,3107,4535,0
+trainStation_fol,6807,2492,1678,895,1742,0
+trainStation_ltl,994,193,232,212,357,0
+trash_fol,2928,1997,313,224,394,0
+trash_ltl,4897,1595,977,655,1670,0
+trash_rl,3474,1842,590,373,669,0

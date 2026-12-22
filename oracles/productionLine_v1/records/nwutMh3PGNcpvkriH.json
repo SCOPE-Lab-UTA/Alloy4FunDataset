@@ -1,0 +1,80 @@
+{
+  "submission_id": "nwutMh3PGNcpvkriH",
+  "model": "productionLine_v1",
+  "invariant": "Inv4",
+  "classification": "overconstrained",
+  "prior_label": "dataset_incorrect",
+  "prior_label_matches": true,
+  "source": {
+    "source_file": "jyS8Bmceejj9pLbTW.json",
+    "source_line": 139,
+    "model": "productionLine_v1",
+    "decision": "keep",
+    "reason": "dataset_incorrect",
+    "invariant": "Inv4",
+    "oracle_predicate": "Inv4o",
+    "original_check": "check Inv4OK {\n    (Inv1o and Inv2o and Inv3o and (some ShouldBeRejected iff (Inv4 and not Inv4o))) implies (Inv4 iff Inv4o)\n}",
+    "classification_basis": "recorded_original_check"
+  },
+  "scope": 3,
+  "context": "(Inv1o and Inv2o and Inv3o and (some ShouldBeRejected iff (Inv4 and not Inv4o)))",
+  "generated_model": "models/nwutMh3PGNcpvkriH.als",
+  "generated_sha256": "328e49e6271b40ce8bb933c9b55d3ea3d484396ac1453f6bbafe6f6c7581820e",
+  "solver_cache_key": "9fa65bce5119a6b49e42bf9dba143b89ab6bdb87ff02dffef4a88480eef3500a",
+  "solver_result": {
+    "status": "ok",
+    "solver": "sat4j",
+    "commands": {
+      "ODD_feasible": {
+        "sat": true,
+        "check": false,
+        "overall": 3,
+        "bitwidth": 4,
+        "maxseq": 3,
+        "milliseconds": 2,
+        "xml": "/home/goat/Code/PhD/Winter-Break-2026/Alloy4Fun Dataset/jaid_working_dataset/classified/productionLine_v1/solver_cache/9fa65bce5119a6b49e42bf9dba143b89ab6bdb87ff02dffef4a88480eef3500a/ODD_feasible.xml",
+        "student_value": false,
+        "oracle_value": false,
+        "context_value": true
+      },
+      "ODD_under": {
+        "sat": false,
+        "check": false,
+        "overall": 3,
+        "bitwidth": 4,
+        "maxseq": 3,
+        "milliseconds": 2,
+        "xml": null
+      },
+      "ODD_over": {
+        "sat": true,
+        "check": false,
+        "overall": 3,
+        "bitwidth": 4,
+        "maxseq": 3,
+        "milliseconds": 2,
+        "xml": "/home/goat/Code/PhD/Winter-Break-2026/Alloy4Fun Dataset/jaid_working_dataset/classified/productionLine_v1/solver_cache/9fa65bce5119a6b49e42bf9dba143b89ab6bdb87ff02dffef4a88480eef3500a/ODD_over.xml",
+        "student_value": false,
+        "oracle_value": true,
+        "context_value": true
+      },
+      "ODD_correct": {
+        "sat": true,
+        "check": true,
+        "overall": 3,
+        "bitwidth": 4,
+        "maxseq": 3,
+        "milliseconds": 2,
+        "xml": "/home/goat/Code/PhD/Winter-Break-2026/Alloy4Fun Dataset/jaid_working_dataset/classified/productionLine_v1/solver_cache/9fa65bce5119a6b49e42bf9dba143b89ab6bdb87ff02dffef4a88480eef3500a/ODD_correct.xml",
+        "student_value": false,
+        "oracle_value": true,
+        "context_value": true
+      }
+    },
+    "warnings": [
+      "Line 47 column 64 in /home/goat/Code/PhD/Winter-Break-2026/Alloy4Fun Dataset/jaid_working_dataset/classified/productionLine_v1/models/nwutMh3PGNcpvkriH.als:\nThe join operation here always yields an empty set.\nLeft type = {this/Position}\nRight type = {this/Component->this/Product}",
+      "Line 47 column 45 in /home/goat/Code/PhD/Winter-Break-2026/Alloy4Fun Dataset/jaid_working_dataset/classified/productionLine_v1/models/nwutMh3PGNcpvkriH.als:\nSubset operator is redundant, because the right subexpression is always empty.\nLeft type = {this/Product}\nRight type = {none}"
+    ]
+  },
+  "classified_model": "Inv4/overconstrained/nwutMh3PGNcpvkriH.als"
+}

@@ -1,0 +1,112 @@
+{
+  "submission_id": "qHZ5QftnvjWK2ao7d",
+  "model": "productionLine_v2",
+  "invariant": "inv7",
+  "classification": "correct",
+  "prior_label": "dataset_correct",
+  "prior_label_matches": true,
+  "source": {
+    "source_file": "bNCCf9FMRZoxqobfX.json",
+    "source_line": 3047,
+    "model": "productionLine_v2",
+    "decision": "keep",
+    "reason": "dataset_correct",
+    "invariant": "inv7",
+    "oracle_predicate": "inv7o",
+    "original_check": "check inv7 {\n\tinv1o and inv2o and inv3o and inv4o and inv5o and inv6o implies\n\t(inv7 iff inv7o)\n} for 3",
+    "classification_basis": "recorded_original_check"
+  },
+  "context": "inv1o and inv2o and inv3o and inv4o and inv5o and inv6o",
+  "scope_suffix": "for 3",
+  "original_body": "inv1o and inv2o and inv3o and inv4o and inv5o and inv6o implies\n\t(inv7 iff inv7o)",
+  "original_command": "inv7",
+  "oracle": "inv7o",
+  "generated_model": "models/qHZ5QftnvjWK2ao7d.als",
+  "generated_sha256": "36863369c8e28ea834ccc00307b2891be21547cec65fcdfcce225f4169296b70",
+  "classified_model": "inv7/correct/qHZ5QftnvjWK2ao7d.als",
+  "solver_cache_key": "7ea503044fc2b2273e4cee0473651e5c710897c81d7b70c8be9153d1190566dc",
+  "solver_result": {
+    "status": "ok",
+    "solver": "sat4j",
+    "commands": {
+      "ODD_original": {
+        "sat": false,
+        "check": true,
+        "overall": 3,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 3,
+        "milliseconds": 3,
+        "xml": null
+      },
+      "ODD_feasible": {
+        "sat": true,
+        "check": false,
+        "overall": 3,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 3,
+        "milliseconds": 4,
+        "xml": "/home/goat/Code/PhD/Winter-Break-2026/Alloy4Fun Dataset/jaid_working_dataset/classified/productionLine_v2/solver_cache/7ea503044fc2b2273e4cee0473651e5c710897c81d7b70c8be9153d1190566dc/ODD_feasible.xml",
+        "student_value": true,
+        "oracle_value": true,
+        "context_value": true
+      },
+      "ODD_under": {
+        "sat": false,
+        "check": false,
+        "overall": 3,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 3,
+        "milliseconds": 3,
+        "xml": null
+      },
+      "ODD_over": {
+        "sat": false,
+        "check": false,
+        "overall": 3,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 3,
+        "milliseconds": 3,
+        "xml": null
+      },
+      "ODD_correct": {
+        "sat": false,
+        "check": true,
+        "overall": 3,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 3,
+        "milliseconds": 3,
+        "xml": null
+      }
+    },
+    "warnings": [
+      "Line 84 column 39 in /home/goat/Code/PhD/Winter-Break-2026/Alloy4Fun Dataset/jaid_working_dataset/classified/productionLine_v2/models/qHZ5QftnvjWK2ao7d.als:\n^ (this/Component <: workstation) is redundant since its domain and range are disjoint: {this/Component->this/Workstation}",
+      "Line 84 column 38 in /home/goat/Code/PhD/Winter-Break-2026/Alloy4Fun Dataset/jaid_working_dataset/classified/productionLine_v2/models/qHZ5QftnvjWK2ao7d.als:\nThe join operation here always yields an empty set.\nLeft type = {this/Workstation}\nRight type = {this/Component->this/Workstation}",
+      "Line 84 column 34 in /home/goat/Code/PhD/Winter-Break-2026/Alloy4Fun Dataset/jaid_working_dataset/classified/productionLine_v2/models/qHZ5QftnvjWK2ao7d.als:\nSubset operator is redundant, because the right subexpression is always empty.\nLeft type = {this/Workstation}\nRight type = {none}"
+    ]
+  }
+}

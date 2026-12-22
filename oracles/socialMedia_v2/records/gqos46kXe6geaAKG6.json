@@ -1,0 +1,162 @@
+{
+  "submission_id": "gqos46kXe6geaAKG6",
+  "model": "socialMedia_v2",
+  "invariant": "inv7",
+  "classification": "correct",
+  "prior_label": "dataset_correct",
+  "prior_label_matches": true,
+  "source": {
+    "source_file": "x3JXgWhJ3uti5Dzxz.json",
+    "source_line": 23470,
+    "model": "socialMedia_v2",
+    "decision": "keep",
+    "reason": "dataset_correct",
+    "invariant": "inv7",
+    "oracle_predicate": "inv7o",
+    "original_check": "check inv7 {\n\tverifypre[inv1o and inv2o and inv3o and inv4o and inv5o and inv6o,inv7,inv7o]\n} for 4",
+    "classification_basis": "recorded_original_check"
+  },
+  "context": "(some ThisShouldBeRejected iff ((inv7) and not (inv7o))) and (inv1o and inv2o and inv3o and inv4o and inv5o and inv6o)",
+  "scope_suffix": "for 4",
+  "original_body": "verifypre[inv1o and inv2o and inv3o and inv4o and inv5o and inv6o,inv7,inv7o]",
+  "original_command": "inv7",
+  "oracle": "inv7o",
+  "generated_model": "remediation/models/gqos46kXe6geaAKG6.als",
+  "generated_sha256": "407b6b307af28036a0eddf485b30c672f12c6dc511d24d95c276d0061cd544ed",
+  "classified_model": "inv7/correct/gqos46kXe6geaAKG6.als",
+  "solver_cache_key": "fa49e6af3166b4f8bb014f1bd63792322acd37b29f7d9cd57065d15c7e868cfb",
+  "solver_result": {
+    "status": "ok",
+    "solver": "sat4j",
+    "commands": {
+      "ODD_original": {
+        "sat": false,
+        "check": true,
+        "overall": 4,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 4,
+        "milliseconds": 9,
+        "xml": null
+      },
+      "ODD_feasible": {
+        "sat": true,
+        "check": false,
+        "overall": 4,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 4,
+        "milliseconds": 14,
+        "xml": "/home/goat/Code/PhD/Winter-Break-2026/Alloy4Fun Dataset/jaid_working_dataset/classified/socialMedia_v2/remediation/solver_cache/fa49e6af3166b4f8bb014f1bd63792322acd37b29f7d9cd57065d15c7e868cfb/ODD_feasible.xml",
+        "student_value": true,
+        "oracle_value": true,
+        "context_value": true
+      },
+      "ODD_under": {
+        "sat": false,
+        "check": false,
+        "overall": 4,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 4,
+        "milliseconds": 11,
+        "xml": null
+      },
+      "ODD_over": {
+        "sat": false,
+        "check": false,
+        "overall": 4,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 4,
+        "milliseconds": 11,
+        "xml": null
+      },
+      "ODD_correct": {
+        "sat": false,
+        "check": true,
+        "overall": 4,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 4,
+        "milliseconds": 6,
+        "xml": null
+      }
+    },
+    "warnings": []
+  },
+  "remediation": {
+    "manifest": "remediation/manifests/149679a2c50c2fe51fb6c77cada9e12b6b134c9ccf4f6ff11f88d9a7ca23363e.json",
+    "evidence": "remediation/attempts/gqos46kXe6geaAKG6.json",
+    "projection": {
+      "selected_predicate": "inv7",
+      "reachable_definitions": [
+        "inv1o",
+        "inv2o",
+        "inv3o",
+        "inv4o",
+        "inv5o",
+        "inv6o",
+        "inv7",
+        "inv7o",
+        "verify",
+        "verifypre"
+      ],
+      "omitted_unreferenced_bodies": [
+        {
+          "predicate": "inv1",
+          "original_body": "\n\t// Every image is posted by one user.\n\tall p:Photo | one u:User | p in u.posts\n",
+          "original_body_sha256": "e3e897bb703ccef699a5892b46e033c70e9dde709d337ffe81aeceb0aaff7402"
+        },
+        {
+          "predicate": "inv2",
+          "original_body": "\n\t// Users cannot follow themselves.\n\tall u:User | u not in u.follows\n",
+          "original_body_sha256": "cb8250a11c0eaa8b3d6564804ced05cd0051b280d5c8ee6c5aa635db86603e58"
+        },
+        {
+          "predicate": "inv3",
+          "original_body": "\n\t// Users can see ads posted by everyone, \n\t// but only see non ads posted by followed users.\n\tall u:User, p:Photo | p in u.sees implies (p in Ad or p in u.follows.posts)\n",
+          "original_body_sha256": "f00f1e43eb1ec432e19e9812acc2850ac22a7b28202ebca5d8fefe870e821f15"
+        },
+        {
+          "predicate": "inv4",
+          "original_body": "\n\t// If a user posts an ad then all its posts should be labeled as ads. \n\tall u:User | (some a:Ad | a in u.posts) implies (all p:u.posts | p in Ad)\n\n",
+          "original_body_sha256": "ace1de3a7e71fbb2191448e2d3f704029ba685c5204cfb4fe6c65e93530ef0b5"
+        },
+        {
+          "predicate": "inv5",
+          "original_body": "\n\t// Influencers are followed by everyone else.\n\tall disjoint u,i:User | i in Influencer implies i in u.follows\n",
+          "original_body_sha256": "a0e3e7344edb3a63306ff8a4329416e19f1c4119751f216818132626ebf0cec4"
+        },
+        {
+          "predicate": "inv6",
+          "original_body": "\n\t// Influencers post every day.\n\tall i:Influencer, d:Day | d in i.posts.date\n",
+          "original_body_sha256": "31c2789574a33734eff029c87315e84a687cdf6333ec0443ac107f005ca46532"
+        }
+      ],
+      "original_code_sha256": "29fb0abfe111de3e5e75c987f7621d975428f01a37130f4da2e9fb2e2477890b",
+      "projected_code_sha256": "e1f959add4bec54bd612e495d86ba9f926c8f688be9a2e9a828dcd8d87712b75",
+      "base_and_selected_answer_unchanged": true
+    }
+  }
+}

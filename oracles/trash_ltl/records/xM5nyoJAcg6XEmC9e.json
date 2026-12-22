@@ -1,0 +1,110 @@
+{
+  "submission_id": "xM5nyoJAcg6XEmC9e",
+  "model": "trash_ltl",
+  "invariant": "prop1",
+  "classification": "correct",
+  "prior_label": "dataset_correct",
+  "prior_label_matches": true,
+  "source": {
+    "source_file": "9jPK8KBWzjFmBx4Hb.json",
+    "source_line": 4964,
+    "model": "trash_ltl",
+    "decision": "keep",
+    "reason": "dataset_correct",
+    "invariant": "prop1",
+    "oracle_predicate": "prop1o",
+    "original_check": "check prop1Ok { ((some RejectedByOracle iff (prop1 and not prop1o))) implies (prop1o iff prop1) }",
+    "classification_basis": "recorded_original_check"
+  },
+  "context": "((some RejectedByOracle iff (prop1 and not prop1o)))",
+  "scope_suffix": "",
+  "original_body": "((some RejectedByOracle iff (prop1 and not prop1o))) implies (prop1o iff prop1)",
+  "original_command": "prop1Ok",
+  "oracle": "prop1o",
+  "generated_model": "models/xM5nyoJAcg6XEmC9e.als",
+  "generated_sha256": "fbb078001dfd460b92af4084d25701917fcd961cad129a1dfbceaffc22b2e80c",
+  "classified_model": "prop1/correct/xM5nyoJAcg6XEmC9e.als",
+  "solver_cache_key": "922cdcbead516b8f65f2b046fd0ab67a707ebafe9598a90347f2498fafda03ad",
+  "solver_result": {
+    "status": "ok",
+    "solver": "sat4j",
+    "commands": {
+      "ODD_original": {
+        "sat": false,
+        "check": true,
+        "overall": -1,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": 1,
+        "effective_maxtrace": 10,
+        "is_temporal": true,
+        "bitwidth": 4,
+        "maxseq": 4,
+        "milliseconds": 23,
+        "xml": null
+      },
+      "ODD_feasible": {
+        "sat": true,
+        "check": false,
+        "overall": -1,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": 1,
+        "effective_maxtrace": 10,
+        "is_temporal": true,
+        "bitwidth": 4,
+        "maxseq": 4,
+        "milliseconds": 2,
+        "xml": "/home/goat/Code/PhD/Winter-Break-2026/Alloy4Fun Dataset/jaid_working_dataset/classified/trash_ltl/solver_cache/922cdcbead516b8f65f2b046fd0ab67a707ebafe9598a90347f2498fafda03ad/ODD_feasible.xml",
+        "student_value": false,
+        "oracle_value": false,
+        "context_value": true
+      },
+      "ODD_under": {
+        "sat": false,
+        "check": false,
+        "overall": -1,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": 1,
+        "effective_maxtrace": 10,
+        "is_temporal": true,
+        "bitwidth": 4,
+        "maxseq": 4,
+        "milliseconds": 20,
+        "xml": null
+      },
+      "ODD_over": {
+        "sat": false,
+        "check": false,
+        "overall": -1,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": 1,
+        "effective_maxtrace": 10,
+        "is_temporal": true,
+        "bitwidth": 4,
+        "maxseq": 4,
+        "milliseconds": 20,
+        "xml": null
+      },
+      "ODD_correct": {
+        "sat": false,
+        "check": true,
+        "overall": -1,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": 1,
+        "effective_maxtrace": 10,
+        "is_temporal": true,
+        "bitwidth": 4,
+        "maxseq": 4,
+        "milliseconds": 22,
+        "xml": null
+      }
+    },
+    "warnings": [
+      "Line 30 column 8 in /home/goat/Code/PhD/Winter-Break-2026/Alloy4Fun Dataset/jaid_working_dataset/classified/trash_ltl/models/xM5nyoJAcg6XEmC9e.als:\nImplicit in-line conjunction between two formulas:\n(no File) and (after some File)"
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "submission_id": "SfWD77TDfHWg2tkHX",
+  "initial_classification": "unresolved",
+  "new_classification": "unresolved",
+  "projection": {
+    "selected_predicate": "inv5",
+    "reachable_definitions": [
+      "inv1o",
+      "inv2o",
+      "inv3o",
+      "inv4o",
+      "inv5",
+      "inv5o",
+      "verify",
+      "verifypre"
+    ],
+    "omitted_unreferenced_bodies": [
+      {
+        "predicate": "inv1",
+        "original_body": "\n\t// Every image is posted by one user.\n\tall p:Photo | one u:User | p in u.posts\n",
+        "original_body_sha256": "e3e897bb703ccef699a5892b46e033c70e9dde709d337ffe81aeceb0aaff7402"
+      },
+      {
+        "predicate": "inv2",
+        "original_body": "\n\t// Users cannot follow themselves.\n\tall u:User | u not in u.follows\n",
+        "original_body_sha256": "cb8250a11c0eaa8b3d6564804ced05cd0051b280d5c8ee6c5aa635db86603e58"
+      },
+      {
+        "predicate": "inv3",
+        "original_body": "\n\t// Users can see ads posted by everyone, \n\t// but only see non ads posted by followed users.\n\tall u:User, p:Photo | p in u.sees implies (p in Ad or p in u.follows.posts)\n",
+        "original_body_sha256": "f00f1e43eb1ec432e19e9812acc2850ac22a7b28202ebca5d8fefe870e821f15"
+      },
+      {
+        "predicate": "inv4",
+        "original_body": "\n\t// If a user posts an ad then all its posts should be labeled as ads. \n\tall u:User | (some a:Ad | a in u.posts) implies (all p:u.posts | p in Ad)\n\n",
+        "original_body_sha256": "ace1de3a7e71fbb2191448e2d3f704029ba685c5204cfb4fe6c65e93530ef0b5"
+      }
+    ],
+    "original_code_sha256": "7379af74b551f3efa0261cf18ebe1d8b9d8d774000f39cd29df1f5302a00bbc9",
+    "projected_code_sha256": "77b4c43ac6f2bd10ff21ae779afeac438f74e14500cbd204167586009960032a",
+    "base_and_selected_answer_unchanged": true
+  },
+  "result": {
+    "status": "error",
+    "error_type": "edu.mit.csail.sdg.alloy4.ErrorSyntax",
+    "message": "Syntax error in /home/goat/Code/PhD/Winter-Break-2026/Alloy4Fun Dataset/jaid_working_dataset/classified/socialMedia_v2/remediation/models/SfWD77TDfHWg2tkHX.als at line 44 column 2:\nThere are 38 possible tokens that can appear here:\n! # ( * @ Int NAME NUMBER STRING String ^ after all always before disj eventually fun historically iden int let lone no none once one pred seq set some steps sum this univ { } ~ "
+  },
+  "seconds": 0.02
+}

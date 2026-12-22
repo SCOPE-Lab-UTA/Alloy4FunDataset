@@ -1,0 +1,182 @@
+{
+  "submission_id": "RvRPek4KhoGNzvR5X",
+  "model": "socialMedia_v2",
+  "invariant": "inv8",
+  "classification": "underconstrained",
+  "prior_label": "dataset_incorrect",
+  "prior_label_matches": true,
+  "source": {
+    "source_file": "x3JXgWhJ3uti5Dzxz.json",
+    "source_line": 23472,
+    "model": "socialMedia_v2",
+    "decision": "keep",
+    "reason": "dataset_incorrect",
+    "invariant": "inv8",
+    "oracle_predicate": "inv8o",
+    "original_check": "check inv8 {\n\tverifypre[inv1o and inv2o and inv3o and inv4o and inv5o and inv6o and inv7o,inv8,inv8o]\n} for 3",
+    "classification_basis": "recorded_original_check"
+  },
+  "context": "(some ThisShouldBeRejected iff ((inv8) and not (inv8o))) and (inv1o and inv2o and inv3o and inv4o and inv5o and inv6o and inv7o)",
+  "scope_suffix": "for 3",
+  "original_body": "verifypre[inv1o and inv2o and inv3o and inv4o and inv5o and inv6o and inv7o,inv8,inv8o]",
+  "original_command": "inv8",
+  "oracle": "inv8o",
+  "generated_model": "remediation/models/RvRPek4KhoGNzvR5X.als",
+  "generated_sha256": "76ae995f860a38199950ac960857923017b3ef4a8fce5fdf53801e5f2dc2db48",
+  "classified_model": "inv8/underconstrained/RvRPek4KhoGNzvR5X.als",
+  "solver_cache_key": "6817dc2515f86c34279c485945d456bd14ec2522f43ca6cc8188958787eddb9d",
+  "solver_result": {
+    "status": "ok",
+    "solver": "sat4j",
+    "commands": {
+      "ODD_original": {
+        "sat": true,
+        "check": true,
+        "overall": 3,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 3,
+        "milliseconds": 8,
+        "xml": "/home/goat/Code/PhD/Winter-Break-2026/Alloy4Fun Dataset/jaid_working_dataset/classified/socialMedia_v2/remediation/solver_cache/6817dc2515f86c34279c485945d456bd14ec2522f43ca6cc8188958787eddb9d/ODD_original.xml",
+        "student_value": true,
+        "oracle_value": false,
+        "context_value": true
+      },
+      "ODD_feasible": {
+        "sat": true,
+        "check": false,
+        "overall": 3,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 3,
+        "milliseconds": 7,
+        "xml": "/home/goat/Code/PhD/Winter-Break-2026/Alloy4Fun Dataset/jaid_working_dataset/classified/socialMedia_v2/remediation/solver_cache/6817dc2515f86c34279c485945d456bd14ec2522f43ca6cc8188958787eddb9d/ODD_feasible.xml",
+        "student_value": true,
+        "oracle_value": false,
+        "context_value": true
+      },
+      "ODD_under": {
+        "sat": true,
+        "check": false,
+        "overall": 3,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 3,
+        "milliseconds": 8,
+        "xml": "/home/goat/Code/PhD/Winter-Break-2026/Alloy4Fun Dataset/jaid_working_dataset/classified/socialMedia_v2/remediation/solver_cache/6817dc2515f86c34279c485945d456bd14ec2522f43ca6cc8188958787eddb9d/ODD_under.xml",
+        "student_value": true,
+        "oracle_value": false,
+        "context_value": true
+      },
+      "ODD_over": {
+        "sat": false,
+        "check": false,
+        "overall": 3,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 3,
+        "milliseconds": 3,
+        "xml": null
+      },
+      "ODD_correct": {
+        "sat": true,
+        "check": true,
+        "overall": 3,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 3,
+        "milliseconds": 7,
+        "xml": "/home/goat/Code/PhD/Winter-Break-2026/Alloy4Fun Dataset/jaid_working_dataset/classified/socialMedia_v2/remediation/solver_cache/6817dc2515f86c34279c485945d456bd14ec2522f43ca6cc8188958787eddb9d/ODD_correct.xml",
+        "student_value": true,
+        "oracle_value": false,
+        "context_value": true
+      }
+    },
+    "warnings": [
+      "Line 59 column 43 in /home/goat/Code/PhD/Winter-Break-2026/Alloy4Fun Dataset/jaid_working_dataset/classified/socialMedia_v2/remediation/models/RvRPek4KhoGNzvR5X.als:\nThe join operation here always yields an empty set.\nLeft type = {this/Ad}\nRight type = {this/User->this/Photo}",
+      "Line 59 column 50 in /home/goat/Code/PhD/Winter-Break-2026/Alloy4Fun Dataset/jaid_working_dataset/classified/socialMedia_v2/remediation/models/RvRPek4KhoGNzvR5X.als:\nSubset operator is redundant, because the left subexpression is always empty.\nLeft type = {none}\nRight type = {this/User}",
+      "Line 59 column 67 in /home/goat/Code/PhD/Winter-Break-2026/Alloy4Fun Dataset/jaid_working_dataset/classified/socialMedia_v2/remediation/models/RvRPek4KhoGNzvR5X.als:\nThe join operation here always yields an empty set.\nLeft type = {this/Ad}\nRight type = {this/User->this/Photo}",
+      "Line 59 column 74 in /home/goat/Code/PhD/Winter-Break-2026/Alloy4Fun Dataset/jaid_working_dataset/classified/socialMedia_v2/remediation/models/RvRPek4KhoGNzvR5X.als:\nSubset operator is redundant, because the left subexpression is always empty.\nLeft type = {none}\nRight type = {this/User}"
+    ]
+  },
+  "remediation": {
+    "manifest": "remediation/manifests/149679a2c50c2fe51fb6c77cada9e12b6b134c9ccf4f6ff11f88d9a7ca23363e.json",
+    "evidence": "remediation/attempts/RvRPek4KhoGNzvR5X.json",
+    "projection": {
+      "selected_predicate": "inv8",
+      "reachable_definitions": [
+        "inv1o",
+        "inv2o",
+        "inv3o",
+        "inv4o",
+        "inv5o",
+        "inv6o",
+        "inv7o",
+        "inv8",
+        "inv8o",
+        "verify",
+        "verifypre"
+      ],
+      "omitted_unreferenced_bodies": [
+        {
+          "predicate": "inv1",
+          "original_body": "\n\t// Every image is posted by one user.\n\tall p:Photo | one u:User | p in u.posts\n",
+          "original_body_sha256": "e3e897bb703ccef699a5892b46e033c70e9dde709d337ffe81aeceb0aaff7402"
+        },
+        {
+          "predicate": "inv2",
+          "original_body": "\n\t// Users cannot follow themselves.\n\tall u:User | u not in u.follows\n",
+          "original_body_sha256": "cb8250a11c0eaa8b3d6564804ced05cd0051b280d5c8ee6c5aa635db86603e58"
+        },
+        {
+          "predicate": "inv3",
+          "original_body": "\n\t// Users can see ads posted by everyone, \n\t// but only see non ads posted by followed users.\n\tall u:User, p:Photo | p in u.sees implies (p in Ad or p in u.follows.posts)\n",
+          "original_body_sha256": "f00f1e43eb1ec432e19e9812acc2850ac22a7b28202ebca5d8fefe870e821f15"
+        },
+        {
+          "predicate": "inv4",
+          "original_body": "\n\t// If a user posts an ad then all its posts should be labeled as ads. \n\tall u:User | (some a:Ad | a in u.posts) implies (all p:u.posts | p in Ad)\n\n",
+          "original_body_sha256": "ace1de3a7e71fbb2191448e2d3f704029ba685c5204cfb4fe6c65e93530ef0b5"
+        },
+        {
+          "predicate": "inv5",
+          "original_body": "\n\t// Influencers are followed by everyone else.\n\tall disjoint u,i:User | i in Influencer implies i in u.follows\n",
+          "original_body_sha256": "a0e3e7344edb3a63306ff8a4329416e19f1c4119751f216818132626ebf0cec4"
+        },
+        {
+          "predicate": "inv6",
+          "original_body": "\n\t// Influencers post every day.\n\tall i:Influencer, d:Day | d in i.posts.date\n",
+          "original_body_sha256": "31c2789574a33734eff029c87315e84a687cdf6333ec0443ac107f005ca46532"
+        },
+        {
+          "predicate": "inv7",
+          "original_body": "\n\t// Suggested are other users followed by followed users, but not yet followed.\n\tall u:User | u.suggested = u.follows.follows - u.follows - u\n",
+          "original_body_sha256": "8e0413cac8d5314c36eece57d10e0f94ff8ef2150e7c683a315f0d58f7271833"
+        }
+      ],
+      "original_code_sha256": "7e451efb6e863b4299981473d2a11149c8a2b138b2a462c4f65fb4bcf0fea3b0",
+      "projected_code_sha256": "f085ca24ccbb69c873e1819088a89592f11a048152c8ccef2f09358904633e23",
+      "base_and_selected_answer_unchanged": true
+    }
+  }
+}

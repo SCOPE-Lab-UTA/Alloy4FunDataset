@@ -1,0 +1,130 @@
+{
+  "submission_id": "CoogPw6hm9saxatqB",
+  "initial_classification": "unresolved",
+  "new_classification": "correct",
+  "projection": {
+    "selected_predicate": "inv6",
+    "reachable_definitions": [
+      "inv1o",
+      "inv2o",
+      "inv3o",
+      "inv4o",
+      "inv5o",
+      "inv6",
+      "inv6o",
+      "verify",
+      "verifypre"
+    ],
+    "omitted_unreferenced_bodies": [
+      {
+        "predicate": "inv1",
+        "original_body": "\n\t// Every image is posted by one user.\n\tall p:Photo | one u:User | p in u.posts\n",
+        "original_body_sha256": "e3e897bb703ccef699a5892b46e033c70e9dde709d337ffe81aeceb0aaff7402"
+      },
+      {
+        "predicate": "inv2",
+        "original_body": "\n\t// Users cannot follow themselves.\n\tall u:User | u not in u.follows\n",
+        "original_body_sha256": "cb8250a11c0eaa8b3d6564804ced05cd0051b280d5c8ee6c5aa635db86603e58"
+      },
+      {
+        "predicate": "inv3",
+        "original_body": "\n\t// Users can see ads posted by everyone, \n\t// but only see non ads posted by followed users.\n\tall u:User, p:Photo | p in u.sees implies (p in Ad or p in u.follows.posts)\n",
+        "original_body_sha256": "f00f1e43eb1ec432e19e9812acc2850ac22a7b28202ebca5d8fefe870e821f15"
+      },
+      {
+        "predicate": "inv4",
+        "original_body": "\n\t// If a user posts an ad then all its posts should be labeled as ads. \n\tall u:User | (some a:Ad | a in u.posts) implies (all p:u.posts | p in Ad)\n\n",
+        "original_body_sha256": "ace1de3a7e71fbb2191448e2d3f704029ba685c5204cfb4fe6c65e93530ef0b5"
+      },
+      {
+        "predicate": "inv5",
+        "original_body": "\n\t// Influencers are followed by everyone else.\n\tall disjoint u,i:User | i in Influencer implies i in u.follows\n",
+        "original_body_sha256": "a0e3e7344edb3a63306ff8a4329416e19f1c4119751f216818132626ebf0cec4"
+      }
+    ],
+    "original_code_sha256": "56e13e311bc4b03fbc11410acf92c55340482b73557f91de4077516d83036d7c",
+    "projected_code_sha256": "b7a01427cfd2e98896dfbbf36c6f21430150dcea4dc39c296413631348f0da35",
+    "base_and_selected_answer_unchanged": true
+  },
+  "result": {
+    "status": "ok",
+    "solver": "sat4j",
+    "commands": {
+      "ODD_original": {
+        "sat": false,
+        "check": true,
+        "overall": 3,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 3,
+        "milliseconds": 96,
+        "xml": null
+      },
+      "ODD_feasible": {
+        "sat": true,
+        "check": false,
+        "overall": 3,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 3,
+        "milliseconds": 30,
+        "xml": "/home/goat/Code/PhD/Winter-Break-2026/Alloy4Fun Dataset/jaid_working_dataset/classified/socialMedia_v2/remediation/solver_cache/a6eb732200dffe2e2d3f4bcb7494862cd6da7893b64991f271a2ad98b952611f/ODD_feasible.xml",
+        "student_value": true,
+        "oracle_value": true,
+        "context_value": true
+      },
+      "ODD_under": {
+        "sat": false,
+        "check": false,
+        "overall": 3,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 3,
+        "milliseconds": 18,
+        "xml": null
+      },
+      "ODD_over": {
+        "sat": false,
+        "check": false,
+        "overall": 3,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 3,
+        "milliseconds": 20,
+        "xml": null
+      },
+      "ODD_correct": {
+        "sat": false,
+        "check": true,
+        "overall": 3,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 3,
+        "milliseconds": 11,
+        "xml": null
+      }
+    },
+    "warnings": []
+  },
+  "seconds": 0.45
+}

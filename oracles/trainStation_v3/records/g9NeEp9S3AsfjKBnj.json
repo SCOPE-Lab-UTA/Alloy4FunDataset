@@ -1,0 +1,106 @@
+{
+  "submission_id": "g9NeEp9S3AsfjKBnj",
+  "model": "trainStation_v3",
+  "invariant": "inv6",
+  "classification": "correct",
+  "prior_label": "dataset_correct",
+  "prior_label_matches": true,
+  "source": {
+    "source_file": "cXPP9QBPTYgTX6WJ6.json",
+    "source_line": 4051,
+    "model": "trainStation_v3",
+    "decision": "review",
+    "reason": "changed_base_or_commands"
+  },
+  "context": "(some ThisShouldBeRejected iff ((inv6) and not (inv6o))) and (inv1o and inv2o and inv3o and inv4o and inv5o)",
+  "scope_suffix": "for 4",
+  "original_body": "verifypre[inv1o and inv2o and inv3o and inv4o and inv5o,inv6,inv6o]",
+  "original_command": "inv6",
+  "oracle": "inv6o",
+  "generated_model": "models/g9NeEp9S3AsfjKBnj.als",
+  "generated_sha256": "2276e433d3fd916e77280f1e221f026a5d14689efe60e6f88f8355095f8771b3",
+  "classified_model": "inv6/correct/g9NeEp9S3AsfjKBnj.als",
+  "solver_cache_key": "29d7a8323c301118c01fd85b5bea84f5f17268981e6f1b7ef272b68e239829d4",
+  "solver_result": {
+    "status": "ok",
+    "solver": "sat4j",
+    "commands": {
+      "ODD_original": {
+        "sat": false,
+        "check": true,
+        "overall": 4,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 4,
+        "milliseconds": 2,
+        "xml": null
+      },
+      "ODD_feasible": {
+        "sat": true,
+        "check": false,
+        "overall": 4,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 4,
+        "milliseconds": 2,
+        "xml": "/home/goat/Code/PhD/Winter-Break-2026/Alloy4Fun Dataset/jaid_working_dataset/classified/trainStation_v3/solver_cache/29d7a8323c301118c01fd85b5bea84f5f17268981e6f1b7ef272b68e239829d4/ODD_feasible.xml",
+        "student_value": false,
+        "oracle_value": false,
+        "context_value": true
+      },
+      "ODD_under": {
+        "sat": false,
+        "check": false,
+        "overall": 4,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 4,
+        "milliseconds": 3,
+        "xml": null
+      },
+      "ODD_over": {
+        "sat": false,
+        "check": false,
+        "overall": 4,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 4,
+        "milliseconds": 2,
+        "xml": null
+      },
+      "ODD_correct": {
+        "sat": false,
+        "check": true,
+        "overall": 4,
+        "minprefix": -1,
+        "maxprefix": -1,
+        "effective_mintrace": -1,
+        "effective_maxtrace": -1,
+        "is_temporal": false,
+        "bitwidth": 4,
+        "maxseq": 4,
+        "milliseconds": 1,
+        "xml": null
+      }
+    },
+    "warnings": [
+      "Line 75 column 85 in /home/goat/Code/PhD/Winter-Break-2026/Alloy4Fun Dataset/jaid_working_dataset/classified/trainStation_v3/models/g9NeEp9S3AsfjKBnj.als:\nSubset operator is redundant, because the left and right subexpressions are always disjoint.\nLeft type = {this/Signal}\nRight type = {this/Track}"
+    ]
+  }
+}

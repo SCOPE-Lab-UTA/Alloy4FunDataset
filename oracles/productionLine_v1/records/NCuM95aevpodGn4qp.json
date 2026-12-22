@@ -1,0 +1,69 @@
+{
+  "submission_id": "NCuM95aevpodGn4qp",
+  "model": "productionLine_v1",
+  "invariant": "Inv3",
+  "classification": "correct",
+  "prior_label": "dataset_correct",
+  "prior_label_matches": true,
+  "source": {
+    "source_file": "jyS8Bmceejj9pLbTW.json",
+    "source_line": 1255,
+    "model": "productionLine_v1",
+    "decision": "review",
+    "reason": "changed_predicate_declarations"
+  },
+  "scope": 3,
+  "context": "(Inv1o and Inv2o and Inv4o and (some ShouldBeRejected iff (Inv3 and not Inv3o)))",
+  "generated_model": "models/NCuM95aevpodGn4qp.als",
+  "generated_sha256": "24e35922984719df81f3b50f7165376031c5ca59cc4cf0e3b1174f8754ca9273",
+  "solver_cache_key": "66a9e8149988a32114a52606f184b4f88640912abcdb9026ba4ec6a081b8b71e",
+  "solver_result": {
+    "status": "ok",
+    "solver": "sat4j",
+    "commands": {
+      "ODD_feasible": {
+        "sat": true,
+        "check": false,
+        "overall": 3,
+        "bitwidth": 4,
+        "maxseq": 3,
+        "milliseconds": 3,
+        "xml": "/home/goat/Code/PhD/Winter-Break-2026/Alloy4Fun Dataset/jaid_working_dataset/classified/productionLine_v1/solver_cache/66a9e8149988a32114a52606f184b4f88640912abcdb9026ba4ec6a081b8b71e/ODD_feasible.xml",
+        "student_value": false,
+        "oracle_value": false,
+        "context_value": true
+      },
+      "ODD_under": {
+        "sat": false,
+        "check": false,
+        "overall": 3,
+        "bitwidth": 4,
+        "maxseq": 3,
+        "milliseconds": 2,
+        "xml": null
+      },
+      "ODD_over": {
+        "sat": false,
+        "check": false,
+        "overall": 3,
+        "bitwidth": 4,
+        "maxseq": 3,
+        "milliseconds": 2,
+        "xml": null
+      },
+      "ODD_correct": {
+        "sat": false,
+        "check": true,
+        "overall": 3,
+        "bitwidth": 4,
+        "maxseq": 3,
+        "milliseconds": 3,
+        "xml": null
+      }
+    },
+    "warnings": [
+      "Line 35 column 32 in /home/goat/Code/PhD/Winter-Break-2026/Alloy4Fun Dataset/jaid_working_dataset/classified/productionLine_v1/models/NCuM95aevpodGn4qp.als:\nSubset operator is redundant, because the right subexpression is always empty.\nLeft type = {this/Product}\nRight type = {none}"
+    ]
+  },
+  "classified_model": "Inv3/correct/NCuM95aevpodGn4qp.als"
+}
