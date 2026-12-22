@@ -3,9 +3,41 @@
 Each categorized `.als` file evaluates one student's answer to one exercise
 invariant, using that exercise's oracle, assumptions, and scope.
 
-Files are organized as `<model>/<invariant>/<classification>/<submission ID>.als`.
-For example, `productionLine_v1/Inv1/underconstrained/2g7kFa3PuxKWmCWp2.als`
+Files are organized under `oracles/` as
+`oracles/<model>/<invariant>/<classification>/<submission ID>.als`.
+For example, `oracles/productionLine_v1/Inv1/underconstrained/2g7kFa3PuxKWmCWp2.als`
 evaluates the student's `Inv1` answer. The filename is the dataset submission ID.
+
+## Run the example from the terminal
+
+After cloning the GitHub repository, open a terminal in the repository root
+(the directory containing this README). Java must be installed. The Alloy 6.2.0
+CLI jar is at `tools/alloy/org.alloytools.alloy.dist-6.2.0.jar`. Run:
+
+```bash
+java -jar tools/alloy/org.alloytools.alloy.dist-6.2.0.jar exec \
+  -c 'ODD_*' -s sat4j -t none \
+  -o "/tmp/alloy-example-$(date +%s)" \
+  "oracles/productionLine_v1/Inv1/underconstrained/2g7kFa3PuxKWmCWp2.als"
+```
+
+`-c 'ODD_*'` runs all four generated commands. `-t none` suppresses instance
+listings while showing SAT/UNSAT results. The output directory under `/tmp`
+stores the execution receipt.
+
+The example produces these results (Alloy also displays progress information):
+
+```text
+ODD_feasible    SAT
+ODD_under       SAT
+ODD_over        UNSAT
+ODD_correct     SAT
+```
+
+This means **underconstrained**: the student accepts an instance that the oracle
+rejects. `ODD_correct` is a check, so its SAT result means a counterexample was
+found. The classification table below explains the other result combinations.
+To run another categorized file, replace the quoted `.als` path in the command.
 
 ## Names inside the file
 
