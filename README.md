@@ -1,5 +1,10 @@
 # Reading a classified Alloy file
 
+The dataset version is recorded in [VERSION](VERSION). Release history and the
+versioning policy (in an HTML comment) are in [CHANGELOG.md](CHANGELOG.md).
+Each release is identified by an annotated Git tag such as `v1.0.0`.
+For reproducible experiments, record both the dataset version and Git commit.
+
 Each categorized `.als` file evaluates one student's answer to one exercise
 invariant, using that exercise's oracle, assumptions, and scope.
 
