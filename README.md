@@ -3,9 +3,9 @@
 Each categorized `.als` file evaluates one student's answer to one exercise
 invariant, using that exercise's oracle, assumptions, and scope.
 
-Files are organized under `oracles/` as
-`oracles/<model>/<invariant>/<classification>/<submission ID>.als`.
-For example, `oracles/productionLine_v1/Inv1/underconstrained/2g7kFa3PuxKWmCWp2.als`
+Files are organized under `alloy4fun_classified/` as
+`alloy4fun_classified/<model>/<invariant>/<classification>/<submission ID>.als`.
+For example, `alloy4fun_classified/productionLine_v1/Inv1/underconstrained/2g7kFa3PuxKWmCWp2.als`
 evaluates the student's `Inv1` answer. The filename is the dataset submission ID.
 
 ## Run the example from the terminal
@@ -18,7 +18,7 @@ CLI jar is at `tools/alloy/org.alloytools.alloy.dist-6.2.0.jar`. Run:
 java -jar tools/alloy/org.alloytools.alloy.dist-6.2.0.jar exec \
   -c 'ODD_*' -s sat4j -t none \
   -o "/tmp/alloy-example-$(date +%s)" \
-  "oracles/productionLine_v1/Inv1/underconstrained/2g7kFa3PuxKWmCWp2.als"
+  "alloy4fun_classified/productionLine_v1/Inv1/underconstrained/2g7kFa3PuxKWmCWp2.als"
 ```
 
 `-c 'ODD_*'` runs all four generated commands. `-t none` suppresses instance
