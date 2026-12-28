@@ -1,0 +1,210 @@
+open util/ordering[Grade]
+
+sig Person {
+	teaches : set Course,
+	enrolled : set Course,
+	projects : set Project
+}
+
+sig Professor,Student in Person {}
+
+sig Course {
+	projects : set Project,
+	grades : Person -> Grade
+}
+
+sig Project {}
+
+sig Grade {}
+
+// Specify the following properties
+// You can check their correctness with the different commands and
+// when specifying each property you can assume all the previous ones to be true
+
+pred inv1 {
+	// Only students can be enrolled in courses
+	no (Person-Student) & enrolled.Course
+  	
+}
+
+
+pred inv2 {
+	// Only professors can teach courses
+  	no (Person-Professor) & teaches.Course
+}
+
+
+pred inv3 {
+	// Courses must have teachers
+  	all c:Course | some teaches.c
+	
+}
+
+
+pred inv4 {
+	// Projects are proposed by one course
+  	all p:Project | p in Course.projects
+  	all p:Project,c1,c2:Course | p in c1.projects and p in c2.projects implies c1=c2
+}
+
+
+pred inv5 {
+	// Only students work on projects and 
+	no (Person-Student) & projects.Project
+	// projects must have someone working on them
+  	
+  	all p:Project | some pe:Person | pe in projects.p
+	
+}
+
+
+pred inv6 {
+	// Students only work on projects of courses they are enrolled in
+	all p:Project,s:Student,c:Course | p in s.projects and p in c.projects implies c in s.enrolled
+}
+
+
+pred inv7 {
+	// Students work on at most one project per course
+  	all p1,p2:Project,s:Student,c:Course | p1 in s.projects and p2 in s.projects and p1 in c.projects and p2 in c.projects implies p1=p2
+}
+
+
+pred inv8 {
+	// A professor cannot teach herself
+	all p:Professor,c:Course | c in p.teaches implies c not in p.enrolled
+}
+
+
+pred inv9 {
+	// A professor cannot teach colleagues
+  	
+  	all p1,p2:Professor,c1,c2:Course | (c1 in p1.teaches and c1 in p2.teaches) implies 
+       (c2 in p1.teaches implies c2 not in p2.enrolled)
+}
+
+
+pred inv10 {
+	// Only students have grades
+	no (Person-Student) & Course.grades.Grade
+  	
+}
+
+
+pred inv11 {
+	// Students only have grades in courses they are enrolled
+  	
+  	all p:Person,c:Course,g:Grade | g in p.(c.grades) implies (c in p.enrolled)
+}
+
+
+pred inv12 {
+	// Students have at most one grade per course
+  	all c:Course | lone c.grades
+  	
+}
+
+
+pred inv13 {
+	// A student with the highest mark in a course must have worked on a project on that course
+  	all s:Student,c:Course | s in c.grades.last implies (some p:Project | p in c.projects and p in s.projects)
+}
+
+
+pred inv14 {
+	// A student cannot work with the same student in different projects
+	all s1,s2:Student,p1,p2:Project | s1!=s2 and p1 in s1.projects and p1 in s2.projects and p2 in s1.projects and p2 in s2.projects implies p1=p2
+}
+
+
+pred inv15 {
+	// Students working on the same project in a course cannot have marks differing by more than one unit
+	all s1,s2 : Student,p:Project,c:Course,g1,g2 : Grade | p in s1.projects and p in s2.projects and p in c.projects implies
+  	g1 in s1.(c.grades) and g2 in s2.(c.grades) implies g1=prev[g2] or g2=prev[g1] or g1=g2
+}
+
+//SECRET
+pred inv1o {
+	enrolled in Student -> Course
+}
+
+//SECRET
+pred inv2o {
+	teaches in Professor -> Course
+}
+
+//SECRET
+pred inv3o {
+	teaches in Person some -> Course
+}
+
+//SECRET
+pred inv4o {
+	all p : Project | one (Course <: projects).p
+}
+
+//SECRET
+pred inv5o {
+	all p : Project | some (Person <: projects).p
+	all p : Project | (Person <: projects).p in Student
+}
+
+//SECRET
+pred inv6o {
+	all p : Person | p.projects in p.enrolled.projects
+}
+
+//SECRET
+pred inv7o {
+	all p : Person, c : Course | lone p.projects & c.projects
+}
+
+//SECRET
+pred inv8o {
+	(all p : Person | no p.teaches & p.enrolled)
+}
+
+//SECRET
+pred inv9o {
+	all p : Person | no (p.teaches.~teaches - p) & p.teaches.~enrolled
+}
+
+//SECRET
+pred inv10o {
+	Course.grades.Grade in Student
+}
+
+//SECRET
+pred inv11o {
+	all c : Course | c.grades.Grade in enrolled.c
+}
+
+//SECRET
+pred inv12o {
+	all p : Person, c : Course | lone p.(c.grades)
+}
+
+//SECRET
+pred inv13o {
+	all c : Course, p : Person | last in p.(c.grades) implies some p.projects & c.projects
+}
+
+//SECRET
+pred inv14o {
+	all p : Person, disj x,y : p.projects | no ((Person <: projects).x & projects.y) - p
+}
+
+//SECRET
+pred inv15o {
+	all c : Course, p : c.projects, disj x,y : (Person <: projects).p | some c.grades[x] and some c.grades[y] implies c.grades[x] in c.grades[y].(prev+iden+next)
+}
+
+// --- Output Directed Debugging (ODD) Comparisons ---
+pred ODD_student { inv5 }
+pred ODD_oracle { inv5o }
+pred ODD_context { inv1o and inv2o and inv3o and inv4o }
+
+run ODD_feasible { ODD_context } for 2
+run ODD_under { ODD_context and ODD_student and not ODD_oracle } for 2
+run ODD_over { ODD_context and not ODD_student and ODD_oracle } for 2
+check ODD_correct { ODD_context implies (ODD_student iff ODD_oracle) } for 2

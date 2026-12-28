@@ -1,0 +1,18 @@
+{
+  "_id": "gLN98Daky9TjK5t89",
+  "model": "graphs",
+  "invariant": "undirected",
+  "classification": "overconstrained",
+  "scope": "for 3",
+  "original_sat": 1,
+  "time": "2019-10-16 17:51:19",
+  "derivationOf": "efkY2hspDKufut8cR",
+  "odd_results": {
+    "status": "ok",
+    "label": "overconstrained",
+    "feasible": true,
+    "under": false,
+    "over": true,
+    "correct_ce": true
+  }
+}

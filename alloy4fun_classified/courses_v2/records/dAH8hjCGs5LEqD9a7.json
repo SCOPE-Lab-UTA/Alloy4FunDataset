@@ -1,0 +1,18 @@
+{
+  "_id": "dAH8hjCGs5LEqD9a7",
+  "model": "courses_v2",
+  "invariant": "inv1",
+  "classification": "underconstrained",
+  "scope": "for 2",
+  "original_sat": 1,
+  "time": "2023-9-24 18:30:16",
+  "derivationOf": "BrZuiKGQ9mKDfBKHA",
+  "odd_results": {
+    "status": "ok",
+    "label": "underconstrained",
+    "feasible": true,
+    "under": true,
+    "over": false,
+    "correct_ce": true
+  }
+}

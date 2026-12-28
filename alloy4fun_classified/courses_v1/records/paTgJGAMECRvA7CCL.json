@@ -1,0 +1,18 @@
+{
+  "_id": "paTgJGAMECRvA7CCL",
+  "model": "courses_v1",
+  "invariant": "inv6",
+  "classification": "correct",
+  "scope": "for 2",
+  "original_sat": 0,
+  "time": "2022-10-18 18:36:38",
+  "derivationOf": "RTRtuHC8s37d7HW6b",
+  "odd_results": {
+    "status": "ok",
+    "label": "correct",
+    "feasible": true,
+    "under": false,
+    "over": false,
+    "correct_ce": false
+  }
+}

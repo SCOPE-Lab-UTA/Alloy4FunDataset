@@ -1,0 +1,18 @@
+{
+  "_id": "HWQa8dbKztDXaQkiD",
+  "model": "cv_v2",
+  "invariant": "Inv1",
+  "classification": "underconstrained",
+  "scope": "for 3",
+  "original_sat": 1,
+  "time": "2020-11-26 16:48:11",
+  "derivationOf": "WGdhwKZnCu7aKhXq9",
+  "odd_results": {
+    "status": "ok",
+    "label": "underconstrained",
+    "feasible": true,
+    "under": true,
+    "over": false,
+    "correct_ce": true
+  }
+}

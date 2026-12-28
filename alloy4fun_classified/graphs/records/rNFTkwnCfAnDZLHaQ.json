@@ -1,0 +1,18 @@
+{
+  "_id": "rNFTkwnCfAnDZLHaQ",
+  "model": "graphs",
+  "invariant": "undirected",
+  "classification": "correct",
+  "scope": "for 3",
+  "original_sat": 0,
+  "time": "2021-11-17 01:15:17",
+  "derivationOf": "cDd2ahfhH64GpkuNf",
+  "odd_results": {
+    "status": "ok",
+    "label": "correct",
+    "feasible": true,
+    "under": false,
+    "over": false,
+    "correct_ce": false
+  }
+}

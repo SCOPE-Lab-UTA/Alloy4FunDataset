@@ -1,0 +1,18 @@
+{
+  "_id": "pt5mfZtjWFyZ2qLjK",
+  "model": "graphs",
+  "invariant": "noLoops",
+  "classification": "underconstrained",
+  "scope": "for 3",
+  "original_sat": 1,
+  "time": "2019-10-17 10:28:35",
+  "derivationOf": "WHunptE7RoLYc2aYR",
+  "odd_results": {
+    "status": "ok",
+    "label": "underconstrained",
+    "feasible": true,
+    "under": true,
+    "over": false,
+    "correct_ce": true
+  }
+}

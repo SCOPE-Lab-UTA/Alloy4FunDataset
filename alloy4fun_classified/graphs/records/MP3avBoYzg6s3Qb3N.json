@@ -1,0 +1,18 @@
+{
+  "_id": "MP3avBoYzg6s3Qb3N",
+  "model": "graphs",
+  "invariant": "noLoops",
+  "classification": "correct",
+  "scope": "for 3",
+  "original_sat": 0,
+  "time": "2020-4-16 18:31:36",
+  "derivationOf": "JYH9Knp36mFjwWMHz",
+  "odd_results": {
+    "status": "ok",
+    "label": "correct",
+    "feasible": true,
+    "under": false,
+    "over": false,
+    "correct_ce": false
+  }
+}

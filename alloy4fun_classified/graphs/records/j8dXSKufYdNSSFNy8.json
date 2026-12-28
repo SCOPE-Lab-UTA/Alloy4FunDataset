@@ -1,0 +1,18 @@
+{
+  "_id": "j8dXSKufYdNSSFNy8",
+  "model": "graphs",
+  "invariant": "weaklyConnected",
+  "classification": "overconstrained",
+  "scope": "for 3",
+  "original_sat": 1,
+  "time": "2020-1-8 19:54:38",
+  "derivationOf": "AnAm6jSq8KLPSrEyj",
+  "odd_results": {
+    "status": "ok",
+    "label": "overconstrained",
+    "feasible": true,
+    "under": false,
+    "over": true,
+    "correct_ce": true
+  }
+}

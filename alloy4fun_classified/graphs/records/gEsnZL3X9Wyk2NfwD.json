@@ -1,0 +1,18 @@
+{
+  "_id": "gEsnZL3X9Wyk2NfwD",
+  "model": "graphs",
+  "invariant": "oriented",
+  "classification": "underconstrained",
+  "scope": "for 3",
+  "original_sat": 1,
+  "time": "2023-8-10 12:33:10",
+  "derivationOf": "4Gsahs4C2YMgxfbYM",
+  "odd_results": {
+    "status": "ok",
+    "label": "underconstrained",
+    "feasible": true,
+    "under": true,
+    "over": false,
+    "correct_ce": true
+  }
+}

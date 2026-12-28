@@ -1,0 +1,18 @@
+{
+  "_id": "RdrFdWAN2FGMnMpTP",
+  "model": "lts",
+  "invariant": "inv4",
+  "classification": "both",
+  "scope": "for 3",
+  "original_sat": 1,
+  "time": "2022-3-24 15:40:46",
+  "derivationOf": "NYLujHezTC4sS6y6k",
+  "odd_results": {
+    "status": "ok",
+    "label": "both",
+    "feasible": true,
+    "under": true,
+    "over": true,
+    "correct_ce": true
+  }
+}

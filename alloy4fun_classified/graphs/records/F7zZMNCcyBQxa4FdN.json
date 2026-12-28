@@ -1,0 +1,18 @@
+{
+  "_id": "F7zZMNCcyBQxa4FdN",
+  "model": "graphs",
+  "invariant": "acyclic",
+  "classification": "overconstrained",
+  "scope": "for 3",
+  "original_sat": 1,
+  "time": "2020-11-7 16:53:51",
+  "derivationOf": "XSrtdPGcD94CurAMg",
+  "odd_results": {
+    "status": "ok",
+    "label": "overconstrained",
+    "feasible": true,
+    "under": false,
+    "over": true,
+    "correct_ce": true
+  }
+}

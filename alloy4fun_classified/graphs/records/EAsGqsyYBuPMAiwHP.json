@@ -1,0 +1,18 @@
+{
+  "_id": "EAsGqsyYBuPMAiwHP",
+  "model": "graphs",
+  "invariant": "oriented",
+  "classification": "correct",
+  "scope": "for 3",
+  "original_sat": 0,
+  "time": "2019-10-17 10:10:36",
+  "derivationOf": "Lsgxeeu7a4ymTcMEF",
+  "odd_results": {
+    "status": "ok",
+    "label": "correct",
+    "feasible": true,
+    "under": false,
+    "over": false,
+    "correct_ce": false
+  }
+}

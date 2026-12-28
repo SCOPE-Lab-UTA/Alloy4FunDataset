@@ -1,0 +1,18 @@
+{
+  "_id": "GWCoicMiL5R4ySNLp",
+  "model": "cv_v1",
+  "invariant": "Inv4",
+  "classification": "underconstrained",
+  "scope": "for 3",
+  "original_sat": 1,
+  "time": "2020-11-19 09:01:39",
+  "derivationOf": "XnMGrNZTn3jaJ4Rx9",
+  "odd_results": {
+    "status": "ok",
+    "label": "underconstrained",
+    "feasible": true,
+    "under": true,
+    "over": false,
+    "correct_ce": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "_id": "4hKQmptX3Zv83ger3",
+  "model": "cv_v2",
+  "invariant": "Inv4",
+  "classification": "overconstrained",
+  "scope": "for 3 but 4 Work, 4 Id",
+  "original_sat": 1,
+  "time": "2020-11-24 12:27:41",
+  "derivationOf": "QwriCyuyEpSej7Ef9",
+  "odd_results": {
+    "status": "ok",
+    "label": "overconstrained",
+    "feasible": true,
+    "under": false,
+    "over": true,
+    "correct_ce": true
+  }
+}

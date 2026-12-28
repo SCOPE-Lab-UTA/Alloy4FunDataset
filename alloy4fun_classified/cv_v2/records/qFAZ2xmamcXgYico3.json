@@ -1,0 +1,18 @@
+{
+  "_id": "qFAZ2xmamcXgYico3",
+  "model": "cv_v2",
+  "invariant": "Inv4",
+  "classification": "correct",
+  "scope": "for 3 but 4 Work, 4 Id",
+  "original_sat": 0,
+  "time": "2021-1-13 23:57:59",
+  "derivationOf": "x5ww895fy7TGseELA",
+  "odd_results": {
+    "status": "ok",
+    "label": "correct",
+    "feasible": true,
+    "under": false,
+    "over": false,
+    "correct_ce": false
+  }
+}

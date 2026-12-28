@@ -1,0 +1,18 @@
+{
+  "_id": "eaxQ2js7TmYbGbHD4",
+  "model": "graphs",
+  "invariant": "stonglyConnected",
+  "classification": "underconstrained",
+  "scope": "for 3",
+  "original_sat": 1,
+  "time": "2023-4-26 15:14:00",
+  "derivationOf": "EAzbvGWRaJnCfoBtD",
+  "odd_results": {
+    "status": "ok",
+    "label": "underconstrained",
+    "feasible": true,
+    "under": true,
+    "over": false,
+    "correct_ce": true
+  }
+}
