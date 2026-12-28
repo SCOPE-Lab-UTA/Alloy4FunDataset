@@ -1,0 +1,18 @@
+{
+  "_id": "uGLDX4buEtWreMThm",
+  "model": "classroom_rl",
+  "invariant": "inv9",
+  "classification": "overconstrained",
+  "scope": "for 3",
+  "original_sat": 1,
+  "time": "2020-1-2 15:24:16",
+  "derivationOf": "YL7mrpsFe8aiRbWKw",
+  "odd_results": {
+    "status": "ok",
+    "label": "overconstrained",
+    "feasible": true,
+    "under": false,
+    "over": true,
+    "correct_ce": true
+  }
+}

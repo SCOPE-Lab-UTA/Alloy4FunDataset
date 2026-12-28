@@ -1,0 +1,18 @@
+{
+  "_id": "SxcJDRFP35MxyKMoa",
+  "model": "courses_v3",
+  "invariant": "inv1",
+  "classification": "both",
+  "scope": "for 2",
+  "original_sat": 1,
+  "time": "2023-10-13 09:50:36",
+  "derivationOf": "kP9GZofSARMmzSoLu",
+  "odd_results": {
+    "status": "ok",
+    "label": "both",
+    "feasible": true,
+    "under": true,
+    "over": true,
+    "correct_ce": true
+  }
+}

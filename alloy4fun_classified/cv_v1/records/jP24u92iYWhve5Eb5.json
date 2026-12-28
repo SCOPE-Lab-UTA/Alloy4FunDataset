@@ -1,0 +1,18 @@
+{
+  "_id": "jP24u92iYWhve5Eb5",
+  "model": "cv_v1",
+  "invariant": "Inv4",
+  "classification": "both",
+  "scope": "for 3",
+  "original_sat": 1,
+  "time": "2022-2-15 20:22:51",
+  "derivationOf": "YCmtTKK4aA2yBkxx9",
+  "odd_results": {
+    "status": "ok",
+    "label": "both",
+    "feasible": true,
+    "under": true,
+    "over": true,
+    "correct_ce": true
+  }
+}

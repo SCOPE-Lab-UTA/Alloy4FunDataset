@@ -1,0 +1,67 @@
+
+
+abstract sig Source {}
+sig User extends Source {
+    profile : set Work,
+    visible : set Work
+}
+sig Institution extends Source {}
+
+sig Id {}
+sig Work {
+    ids : some Id,
+    source : one Source
+}
+
+// Specify the following invariants!
+// You can check their correctness with the different commands and
+// specifying a given invariant you can assume the others to be true.
+
+pred Inv1 { // The works publicly visible in a curriculum must be part of its profile
+  visible in profile
+}
+
+
+pred Inv2 { // A user profile can only have works added by himself or some external institution
+  all x : User | x.profile.source in Institution + x
+}
+
+
+pred Inv3 { // The works added to a profile by a given source cannot have common identifiers
+  all s: Source, u: User | ((source.s & u.profile)<:ids).~((source.s & u.profile)<:ids) in iden
+}
+
+
+pred Inv4 { // The profile of a user cannot have two visible versions of the same work
+  all u: User | ^((u.visible<:ids).~(u.visible<:ids)) in iden
+}
+
+//SECRET
+pred Inv1o {
+	all u : User | u.visible in u.profile
+}
+
+//SECRET
+pred Inv2o {
+	all u : User | u.profile.source in Institution+u
+}
+
+//SECRET
+pred Inv3o {
+	all u : User, disj x,y : u.profile | x.source = y.source implies no (x.ids & y.ids)
+}
+
+//SECRET
+pred Inv4o {
+	all u : User, disj x,y : u.visible | x not in y.^(ids.~ids)
+}
+
+// --- Output Directed Debugging (ODD) Comparisons ---
+pred ODD_student { Inv4 }
+pred ODD_oracle { Inv4o }
+pred ODD_context { Inv1o and Inv2o and Inv3o }
+
+run ODD_feasible { ODD_context } for 3
+run ODD_under { ODD_context and ODD_student and not ODD_oracle } for 3
+run ODD_over { ODD_context and not ODD_student and ODD_oracle } for 3
+check ODD_correct { ODD_context implies (ODD_student iff ODD_oracle) } for 3

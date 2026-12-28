@@ -1,0 +1,18 @@
+{
+  "_id": "SwK2To457So9W495A",
+  "model": "graphs",
+  "invariant": "undirected",
+  "classification": "overconstrained",
+  "scope": "for 3",
+  "original_sat": 1,
+  "time": "2019-10-16 19:22:34",
+  "derivationOf": "xqpuoBSRuwJiXZNgZ",
+  "odd_results": {
+    "status": "ok",
+    "label": "overconstrained",
+    "feasible": true,
+    "under": false,
+    "over": true,
+    "correct_ce": true
+  }
+}

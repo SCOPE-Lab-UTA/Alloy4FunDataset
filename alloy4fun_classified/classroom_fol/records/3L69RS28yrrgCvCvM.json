@@ -1,0 +1,18 @@
+{
+  "_id": "3L69RS28yrrgCvCvM",
+  "model": "classroom_fol",
+  "invariant": "inv15",
+  "classification": "both",
+  "scope": "for 0 but 3 Person",
+  "original_sat": 1,
+  "time": "2022-3-3 19:48:04",
+  "derivationOf": "AAece9aJbGjow8mHK",
+  "odd_results": {
+    "status": "ok",
+    "label": "both",
+    "feasible": true,
+    "under": true,
+    "over": true,
+    "correct_ce": true
+  }
+}

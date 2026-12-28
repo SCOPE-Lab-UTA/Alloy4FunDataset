@@ -1,0 +1,18 @@
+{
+  "_id": "wnjExTkgM3WkG2Npe",
+  "model": "graphs",
+  "invariant": "weaklyConnected",
+  "classification": "both",
+  "scope": "for 3",
+  "original_sat": 1,
+  "time": "2019-10-16 21:03:07",
+  "derivationOf": "oStHAHe58cP997aQm",
+  "odd_results": {
+    "status": "ok",
+    "label": "both",
+    "feasible": true,
+    "under": true,
+    "over": true,
+    "correct_ce": true
+  }
+}

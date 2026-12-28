@@ -1,0 +1,18 @@
+{
+  "_id": "wo5GaJD8vB5jDLzLg",
+  "model": "lts",
+  "invariant": "inv3",
+  "classification": "underconstrained",
+  "scope": "for 3",
+  "original_sat": 1,
+  "time": "2023-1-3 13:05:30",
+  "derivationOf": "J2j3uwqq2pwmpahNg",
+  "odd_results": {
+    "status": "ok",
+    "label": "underconstrained",
+    "feasible": true,
+    "under": true,
+    "over": false,
+    "correct_ce": true
+  }
+}

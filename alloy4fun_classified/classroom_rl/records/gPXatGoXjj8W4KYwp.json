@@ -1,0 +1,18 @@
+{
+  "_id": "gPXatGoXjj8W4KYwp",
+  "model": "classroom_rl",
+  "invariant": "inv7",
+  "classification": "underconstrained",
+  "scope": "for 3",
+  "original_sat": 1,
+  "time": "2020-11-24 10:39:05",
+  "derivationOf": "DZCjo9rri9pYGYY4q",
+  "odd_results": {
+    "status": "ok",
+    "label": "underconstrained",
+    "feasible": true,
+    "under": true,
+    "over": false,
+    "correct_ce": true
+  }
+}

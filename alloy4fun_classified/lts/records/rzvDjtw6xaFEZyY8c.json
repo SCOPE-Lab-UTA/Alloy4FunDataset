@@ -1,0 +1,18 @@
+{
+  "_id": "rzvDjtw6xaFEZyY8c",
+  "model": "lts",
+  "invariant": "inv3",
+  "classification": "correct",
+  "scope": "for 3",
+  "original_sat": 0,
+  "time": "2020-11-18 03:26:05",
+  "derivationOf": "EzhWAoswPi27fTuSL",
+  "odd_results": {
+    "status": "ok",
+    "label": "correct",
+    "feasible": true,
+    "under": false,
+    "over": false,
+    "correct_ce": false
+  }
+}

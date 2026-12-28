@@ -1,0 +1,18 @@
+{
+  "_id": "W76Z82pbnoJi6RqN9",
+  "model": "lts",
+  "invariant": "inv4",
+  "classification": "overconstrained",
+  "scope": "for 3",
+  "original_sat": 1,
+  "time": "2022-10-26 11:15:39",
+  "derivationOf": "j83iMQWhi5vrFTpZy",
+  "odd_results": {
+    "status": "ok",
+    "label": "overconstrained",
+    "feasible": true,
+    "under": false,
+    "over": true,
+    "correct_ce": true
+  }
+}

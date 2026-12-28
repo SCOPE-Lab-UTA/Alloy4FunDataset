@@ -1,0 +1,18 @@
+{
+  "_id": "Ln7uoR6a4fYp98vi4",
+  "model": "classroom_rl",
+  "invariant": "inv5",
+  "classification": "correct",
+  "scope": "for 3",
+  "original_sat": 0,
+  "time": "2021-1-10 22:40:43",
+  "derivationOf": "bBuj95e8TNs6837CY",
+  "odd_results": {
+    "status": "ok",
+    "label": "correct",
+    "feasible": true,
+    "under": false,
+    "over": false,
+    "correct_ce": false
+  }
+}

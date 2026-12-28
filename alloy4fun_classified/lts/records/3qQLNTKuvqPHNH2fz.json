@@ -1,0 +1,18 @@
+{
+  "_id": "3qQLNTKuvqPHNH2fz",
+  "model": "lts",
+  "invariant": "inv3",
+  "classification": "overconstrained",
+  "scope": "for 3",
+  "original_sat": 1,
+  "time": "2020-1-8 18:06:55",
+  "derivationOf": "q2Fi8uWEL8rK7QrzG",
+  "odd_results": {
+    "status": "ok",
+    "label": "overconstrained",
+    "feasible": true,
+    "under": false,
+    "over": true,
+    "correct_ce": true
+  }
+}

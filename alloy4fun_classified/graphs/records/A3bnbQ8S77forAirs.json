@@ -1,0 +1,18 @@
+{
+  "_id": "A3bnbQ8S77forAirs",
+  "model": "graphs",
+  "invariant": "transitive",
+  "classification": "both",
+  "scope": "for 3",
+  "original_sat": 1,
+  "time": "2022-2-13 20:51:11",
+  "derivationOf": "uKQ8m8rvDWQGqu6kw",
+  "odd_results": {
+    "status": "ok",
+    "label": "both",
+    "feasible": true,
+    "under": true,
+    "over": true,
+    "correct_ce": true
+  }
+}

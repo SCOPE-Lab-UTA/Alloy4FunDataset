@@ -1,0 +1,18 @@
+{
+  "_id": "RbPtKzSxxzFhMdMYo",
+  "model": "graphs",
+  "invariant": "weaklyConnected",
+  "classification": "underconstrained",
+  "scope": "for 3",
+  "original_sat": 1,
+  "time": "2019-11-11 12:05:31",
+  "derivationOf": "NYuj43BdvHtHYv4RP",
+  "odd_results": {
+    "status": "ok",
+    "label": "underconstrained",
+    "feasible": true,
+    "under": true,
+    "over": false,
+    "correct_ce": true
+  }
+}

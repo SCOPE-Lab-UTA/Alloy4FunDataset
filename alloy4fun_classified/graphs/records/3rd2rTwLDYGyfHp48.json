@@ -1,0 +1,18 @@
+{
+  "_id": "3rd2rTwLDYGyfHp48",
+  "model": "graphs",
+  "invariant": "stonglyConnected",
+  "classification": "correct",
+  "scope": "for 3",
+  "original_sat": 0,
+  "time": "2020-1-7 23:27:09",
+  "derivationOf": "AXnkcvMmvmvH3ZvkX",
+  "odd_results": {
+    "status": "ok",
+    "label": "correct",
+    "feasible": true,
+    "under": false,
+    "over": false,
+    "correct_ce": false
+  }
+}

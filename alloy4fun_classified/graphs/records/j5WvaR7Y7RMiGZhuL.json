@@ -1,0 +1,18 @@
+{
+  "_id": "j5WvaR7Y7RMiGZhuL",
+  "model": "graphs",
+  "invariant": "undirected",
+  "classification": "correct",
+  "scope": "for 3",
+  "original_sat": 0,
+  "time": "2022-6-21 10:22:34",
+  "derivationOf": "jBSgoNGLSpg7pBgwj",
+  "odd_results": {
+    "status": "ok",
+    "label": "correct",
+    "feasible": true,
+    "under": false,
+    "over": false,
+    "correct_ce": false
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "_id": "RK9yaQbZYpG72AH8W",
+  "model": "graphs",
+  "invariant": "noLoops",
+  "classification": "correct",
+  "scope": "for 3",
+  "original_sat": 0,
+  "time": "2020-11-6 02:01:15",
+  "derivationOf": "SKXBoTpwPTvubgDaK",
+  "odd_results": {
+    "status": "ok",
+    "label": "correct",
+    "feasible": true,
+    "under": false,
+    "over": false,
+    "correct_ce": false
+  }
+}

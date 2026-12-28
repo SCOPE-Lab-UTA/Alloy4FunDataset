@@ -1,0 +1,18 @@
+{
+  "_id": "fFD6vhLWCMjCty9a3",
+  "model": "graphs",
+  "invariant": "undirected",
+  "classification": "both",
+  "scope": "for 3",
+  "original_sat": 1,
+  "time": "2020-11-12 10:59:54",
+  "derivationOf": "9JZ9xyb6JNYYqYdHZ",
+  "odd_results": {
+    "status": "ok",
+    "label": "both",
+    "feasible": true,
+    "under": true,
+    "over": true,
+    "correct_ce": true
+  }
+}

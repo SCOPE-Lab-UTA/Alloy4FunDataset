@@ -1,0 +1,18 @@
+{
+  "_id": "FeLy56GvHkr3N3LLM",
+  "model": "graphs",
+  "invariant": "undirected",
+  "classification": "correct",
+  "scope": "for 3",
+  "original_sat": 0,
+  "time": "2020-6-15 21:31:03",
+  "derivationOf": "dW3y3wsTDonM66dXs",
+  "odd_results": {
+    "status": "ok",
+    "label": "correct",
+    "feasible": true,
+    "under": false,
+    "over": false,
+    "correct_ce": false
+  }
+}

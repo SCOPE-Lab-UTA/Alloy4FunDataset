@@ -1,0 +1,18 @@
+{
+  "_id": "TMh32LCjedgnELTSA",
+  "model": "courses_v3",
+  "invariant": "inv13",
+  "classification": "both",
+  "scope": "for 3",
+  "original_sat": 1,
+  "time": "2024-5-10 13:13:29",
+  "derivationOf": "jSPTbP5oMHr2NgRh4",
+  "odd_results": {
+    "status": "ok",
+    "label": "both",
+    "feasible": true,
+    "under": true,
+    "over": true,
+    "correct_ce": true
+  }
+}

@@ -1,0 +1,98 @@
+
+sig State {
+        trans : Event -> State
+}
+sig Init in State {}
+sig Event {}
+
+
+pred inv1 {
+  trans.State.Event = State
+}
+
+/*
+There is a single initial state.
+*/
+pred inv2 {
+  one Init
+}
+
+/*
+The LTS is deterministic, ie, each state has at most a transition for each event.
+*/
+pred inv3 {
+  all s: State | ~(s.trans).(s.trans) in iden
+}
+
+/*
+All states are reachable from an initial state.
+*/
+pred inv4 {
+  Init.^{x,y: State | some x.trans.y} = State
+}
+
+/*
+All the states have the same events available.
+*/
+pred inv5 {
+  all s, ss: State | s.trans.State = ss.trans.State
+}
+
+/*
+Each event is available in at least a state.
+*/
+pred inv6 {
+  Event in State.trans.State
+}
+
+
+pred inv7 {
+  all s: State.trans.Event | s in s.^{y,x: State | some x.trans.y}
+}
+
+//SECRET
+pred inv1o {
+	all s:State | some s.trans
+}
+
+//SECRET
+pred inv2o {
+	one Init
+}
+
+//SECRET
+pred inv3o {
+	all s : State, e : Event | lone e.(s.trans)
+}
+
+//SECRET
+pred inv4o {
+	let ts = {s1,s2:State | some e:Event | s1->e->s2 in trans} |
+	all s:State | some i:Init | s in i.^ts
+}
+
+//SECRET
+pred inv5o {
+	all s1,s2:State | s1.trans.State = s2.trans.State
+}
+
+//SECRET
+pred inv6o {
+	State.trans.State = Event
+}
+
+//SECRET
+pred inv7o {
+	let ts = {s1,s2:State | some e:Event | s1->e->s2 in trans} |
+	all s:Init.^ts | some i:Init | i in s.^ts
+}
+
+// --- Output Directed Debugging (ODD) Comparisons ---
+pred ODD_student { inv1 }
+pred ODD_oracle { inv1o }
+pred ODD_context { }
+
+run ODD_feasible { ODD_context } for 3
+run ODD_under { ODD_context and ODD_student and not ODD_oracle } for 3
+run ODD_over { ODD_context and not ODD_student and ODD_oracle } for 3
+check ODD_correct { ODD_context implies (ODD_student iff ODD_oracle) } for 3
